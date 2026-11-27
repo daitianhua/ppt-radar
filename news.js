@@ -2,10 +2,134 @@ window.PPT_RADAR = {
   "site": {
     "name": "PPT 每日雷达",
     "slogan": "每天帮企业人盯紧 PPT 工具、软件与设计动态，附一条能落地的建议",
-    "updated": "2026-11-26",
-    "updatedAt": "2026-11-26 09:11"
+    "updated": "2026-11-27",
+    "updatedAt": "2026-11-27 09:24"
   },
   "days": [
+    {
+      "date": "2026-11-27",
+      "items": [
+        {
+          "time": "09:00",
+          "source": "AI 职场工具情报·第七期（2026-11-26，引 Anthropic / Google Cloud 官方博客 11-24、11-25）",
+          "heat": 86,
+          "category": "工具动态",
+          "title": "MCP 成智能体进办公套件的「受管通道」：Skills over MCP 与 Google Workspace MCP 接连落地，Slides 在内",
+          "url": "http://mp.weixin.qq.com/s?__biz=MzAxMzEzMDE1NA==&mid=2652684236&idx=3&sn=b7228ed2bbd155387668e98ba61e7876&chksm=811b7203a8ded96a53b5e094cbffdb5ae6751139f7a341b4ee99807781a2193e39f0117b2229#rd",
+          "summary": "11 月 24 日 Anthropic 宣布 Skills over MCP 进入公开测试——MCP 服务器除了给 Claude 提供工具，还能附带「技能包」（工作流、操作手册、针对某个账号的打法），Claude 按需加载、随服务器更新，Shopify、HubSpot、Atlassian 已接入；长任务后台跑、关键操作前先问用户的 Tasks 与 Elicitation 同步正式可用。次日谷歌跟进：Workspace MCP 服务器与官方 CLI 正式可用，覆盖 Gmail、Drive、Docs、Sheets、Slides、Calendar、Chat、Tasks，Google Cloud Agent Gateway 同步上线；新规是智能体访问 Workspace 数据必须走 MCP 服务器或 CLI，不再直接调 REST API，技术强制执行自 2027-02-01 起、用量计费自 2027-04-01 起。需要说明：Skills over MCP 仍是公开测试非正式版，厂商自报的「SDK 月下载超 7 亿、MCP 连接器超 1 万」为厂商口径。",
+          "tags": [
+            "MCP",
+            "智能体",
+            "Google Workspace",
+            "Skills"
+          ],
+          "reason": "11-24 记的是 Canva 单一 MCP 开放，这次是通道层面的定型——两大厂把智能体接办公套件变成官方受管接口，Slides 也纳入其中，是「AI 做 PPT 从玩具变基础设施」的关键一步。",
+          "action": "有自动化做 deck 的团队现在就盘点：哪些智能体还在直接调 REST API，按 2027-02-01 强制日倒排迁到 MCP 服务器或 CLI；个人用户把做 PPT 的规范写成一份 Skills 挂在 MCP 上，让 AI 每次按同一套路出稿。"
+        },
+        {
+          "time": "09:03",
+          "source": "AI 职场工具情报·第七期（2026-11-26，引微软 Ignite 2026 Work IQ 官方博客 11-18）",
+          "heat": 84,
+          "category": "软件更新",
+          "title": "Copilot 开始「记住你的工作习惯」：PowerPoint 里记住格式、语气和行文结构，下次起草直接套用",
+          "url": "http://mp.weixin.qq.com/s?__biz=MzAxMzEzMDE1NA==&mid=2652684236&idx=3&sn=b7228ed2bbd155387668e98ba61e7876&chksm=811b7203a8ded96a53b5e094cbffdb5ae6751139f7a341b4ee99807781a2193e39f0117b2229#rd",
+          "summary": "微软在 Ignite 2026 发布 Work IQ 记忆更新：Copilot 的记忆从聊天框扩展到 Word、Excel、PowerPoint、Outlook、Teams 全套应用——你常用的格式、语气、行文结构它会自己记住，下次起草直接按你的习惯来；同时上线「记忆引用」，Copilot 用了哪条记忆影响了回答，可在「来源」里点开查看、修改或删除，Outlook 写邮件还能对不同收件人用不同口吻。四项更新里记忆引用已正式可用，其余几项仍在向正式版滚动推出；记忆可在 Copilot 聊天设置的「个性化」里随时查看、关闭或清空。对做 PPT 的价值：不用每次重新交代「标题放上面、摘要三行以内、按公司配色」。",
+          "tags": [
+            "Copilot",
+            "Work IQ",
+            "PowerPoint",
+            "记忆"
+          ],
+          "reason": "11-18 那波记的是 Office 在 Copilot 内 GA，这条是落到日常体验的实打实减负——把反复交代的格式偏好交给他记住，跟「捏智能体复用」是一条线。",
+          "action": "把你在 PPT 里固定要用的格式规范（字号、配色、结论式标题、摘要行数）在 Copilot 里养成一条记忆并验证一次；涉及敏感信息的记忆定期在「个性化」里清空。"
+        },
+        {
+          "time": "09:06",
+          "source": "新浪财经 / 快科技（2026-11-26，微软 Ignite 2026 问答环节）",
+          "heat": 76,
+          "category": "软件更新",
+          "title": "内存占用超 1GB：微软砍掉 People、Files、Calendar 三款 Copilot 伴侣应用，12 月 16 日停服",
+          "url": "https://finance.sina.cn/stock/jdts/2026-11-26/detail-inkaaiez1364487.d.html",
+          "summary": "微软 11 月 26 日宣布退役 People、Files、Calendar 三款 Microsoft 365 伴侣应用，2026 年 12 月 16 日停止工作，已安装用户需自行卸载。这三款是 2025 年发布、面向 M365 企业版与商业版强制安装并固定到任务栏的迷你应用，都内置 Copilot 按钮，基于 WebView2 构建，实际内存占用可超 1GB；微软此前还承认 M365、Defender、OneDrive 等比正常需求多吃近 900MB 内存。Ignite 2026 问答环节官方解释：这三款是大量内存和问题的来源，功能虽有一些但代价很高。官方支持文档明确移除伴侣应用不会删除或影响任何现有功能与 M365 数据。",
+          "tags": [
+            "Microsoft 365",
+            "Copilot",
+            "应用退役",
+            "性能"
+          ],
+          "reason": "和 11-17 记的「下架独立 Word/Excel/PPT 智能体」是同一个做减法的方向——微软在 Ignite 后集中清理功能重复、资源占用高的边缘入口，做 PPT 的入口进一步收敛到 Copilot 主界面。",
+          "action": "任务栏还挂着这三款应用的企业用户，12 月 16 日前卸载即可，不必担心数据丢失；日常从 Copilot 主界面直接创建/编辑 PPT，把重复入口省下的内存留给演示软件本身。"
+        },
+        {
+          "time": "09:09",
+          "source": "微信公众号早报（2026-11-27，引闲鱼平台公开数据）",
+          "heat": 81,
+          "category": "行业新闻",
+          "title": "闲鱼上半年 AI 服务 981.6 万单：AI PPT 与办公代做增长 264%，但卖家月均成交不足 900 元",
+          "url": "http://mp.weixin.qq.com/s?__biz=MzY5MDUyODkzOA==&mid=2247483653&idx=1&sn=a36b232b931ef8346a0be4ba73352b41&chksm=f257ece50dbe2d0b6eb822a13124c0448f24bb10c12d59cfb2396a97a4bcffa2fd599e446f5e#rd",
+          "summary": "11 月 27 日早报梳理闲鱼 AI 服务数据：今年上半年订单达 981.6 万单、同比暴涨 157%，近 500 万人买过 AI 服务，相当于每天五六万单；增速最猛的赛道里，AI PPT 与办公代做增长 264%，技能接单类整体占平台 AI 订单的 45.1%。但另一组数据要一起看：闲鱼 AI 卖家月均成交额不足 900 元，绝大多数入局者一个月只赚几百元；作者指出到 11 月单纯卖提示词已卖不动，还在稳定出单的都是把 AI 封装成开箱即用的交付——PPT 代做一单 30 到 150 元，人工花 15 分钟调排版和配色。数据为平台口径，早报同时提示低价小单沟通成本高、返工多，成交额不等于利润，还有版权风险。",
+          "tags": [
+            "闲鱼",
+            "AI PPT",
+            "副业",
+            "行业数据"
+          ],
+          "reason": "第一次从「真实交易量」角度看 AI PPT 需求——264% 的增长说明市场是真的，但月均不到 900 元也说明「会用工具」和「能靠它挣钱」是两回事，给用户一个清醒的参照。",
+          "action": "想靠这个接单就别卖提示词，把某一类汇报（如述职、答辩）做成固定模板＋15 分钟精修流程，先求交付速度和好评；同时留意素材版权，别直接转卖他人课程或模板。"
+        },
+        {
+          "time": "09:12",
+          "source": "Gamma 官方 Insights《Creative Evals Are Broken》（gamma.app，近期）",
+          "heat": 85,
+          "category": "教程观点",
+          "title": "Gamma 官方谈 AI 设计评测：别看「一句话出 deck」的分数，要看「返修率」——改到能用要多久",
+          "url": "https://gamma.app/cs/insights/creative-evals-are-broken",
+          "summary": "Gamma 官方撰文指出：每月都有新模型被捧为「世界最佳设计师」，但几乎没人敢让模型无人监督地做完一份重要演示——因为真实设计是一长串没有唯一正确答案的小判断，而现有 benchmark 只看最终产出、压成一个分数，完全不像真实设计被评审的方式。Gamma 服务超 1 亿用户，每个请求由其 agent 按需调度一组模型。他们改用两个指标：Acceptance（产出能否不改直接拿去演示或分享）和 Repair ratio（改到能用需要多少工作量，对比从零做）；「75% 完成的 deck 不算赢——如果再花三小时才合品牌、或一个错误摘要让你回头核三份文档，agent 并没帮你省时间」。评分拆成三层：指令遵循（明确要求是否逐条做到）、Craft（无需交代也达到受训设计师标准）、Judgment（没有标准答案时是否做出贴合人和任务的取舍）。",
+          "tags": [
+            "Gamma",
+            "AI 评测",
+            "返修率",
+            "设计判断"
+          ],
+          "reason": "把「AI 做的 PPT 到底好不好」从主观印象变成一个可操作的标准——不是看生成瞬间的惊艳，而是看改到能交付要多久，正好呼应用户「从执行者到对结果负责」的价值观。",
+          "action": "下次挑 AI PPT 工具，别只看演示视频，拿一份自己真实要用的材料跑一遍，记录「改到能直接交」花的时间——超过自己从零做的一半，这工具就不划算；交付前重点查指令是否逐条落实和数据是否要回源。"
+        },
+        {
+          "time": "09:15",
+          "source": "Fahim AI《10 Best AI Presentation Makers for PowerPoint (2027)》（fahimai.com，近期）",
+          "heat": 78,
+          "category": "设计趋势",
+          "title": "2027 AI 演示工具选型风向：模块化卡片、一键整体换肤、可交互网页、内置「谁看了你读到哪」",
+          "url": "https://www.fahimai.com/zh/best-ai-presentation-maker/",
+          "summary": "Fahim AI 的 2027 榜单把 Gamma 列为综合第一（4.8 分、免费起、Plus $9/月），其代表的设计形态值得注意：输入主题一分钟内出完整 deck、用模块化卡片系统让版式自适应、一份内容可在 deck／文档／网页间切换、一键对全部幻灯片整体换肤、把视频和实时网页嵌进幻灯片、以及内置浏览分析（看谁打开、读到第几页，便于跟进）；Prezi 走非线性缩放画布做叙事。榜单也点明短板：Gamma 版式控制有限、PowerPoint 导出不完美、额度会用完，卡片式和传统幻灯片手感不同。选型按「how you present」分三类：一句话出整份、交互吸引用、嵌在 PowerPoint/Google Slides 里留住原工作流。",
+          "tags": [
+            "设计趋势",
+            "交互式演示",
+            "模块化卡片",
+            "选型"
+          ],
+          "reason": "从「导出一份 PPTX」到「一份内容多形态交付＋阅读反馈闭环」，是演示设计这两年最实的变化；榜单同时把导出保真和额度短板摆出来，避免被宣传图带偏。",
+          "action": "先定交付场景再选工具：要发给对方自己读、需要跟进线索，优先看带浏览分析和网页形态的；必须交可编辑 PPTX 的，先用真实模板测一遍导出，确认字体和排版不跑版。"
+        },
+        {
+          "time": "09:18",
+          "source": "编程知识《2026 年 AI PPT Skill 爆发：10 个 GitHub 项目与 Agent 编排实战》（hqwc.cn，近期）",
+          "heat": 80,
+          "category": "工具动态",
+          "title": "AI 做 PPT 进入「Skill 化」阶段：把演示拆成可编排的能力单元，交给 Agent 调度",
+          "url": "http://www.hqwc.cn/a/2042269.html",
+          "summary": "文章梳理 2026 年 GitHub 上一批以「AI PPT Skill」为定位的开源项目：它们不再满足于「输入一句话吐出一份 PPT」，而是把演示文稿制作拆成可组合、可编排、可复用的能力单元交给 Agent 调度——内容理解、大纲规划、版式选择、图表生成、配色方案、导出渲染各自成 Skill，Agent 按任务自主决定调用哪些、什么顺序、中间结果如何传递。作者判断集中爆发有三个原因：Agent 框架在工具编排、状态管理、失败重试上跨过临界点；PPTX 路线有成熟 Python 库、HTML 路线有前端生态，两条工具链都完善；多模态模型能真正读懂表格、图表甚至手绘草图的结构。解决的痛点很明确：市面工具一键生成的往往「能用但不好看」或「好看但改不动」。",
+          "tags": [
+            "AI PPT",
+            "Skill",
+            "Agent 编排",
+            "开源"
+          ],
+          "reason": "和 11-10「捏智能体复用」、今天第一条「Skills over MCP」连成一条线——做 PPT 正从单次生成变成可复用能力的编排，这正是「持续输出沉淀能力」在技术侧的映射。",
+          "action": "想深入的用户不必自研全套，先挑一个开源项目把「大纲规划＋版式选择」两步跑通并固定成自己的模板流程；企业侧把 Skill 当作可复用资产沉淀，别每次都从空白提示词开始。"
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "items": [
