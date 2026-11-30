@@ -2,10 +2,134 @@ window.PPT_RADAR = {
   "site": {
     "name": "PPT 每日雷达",
     "slogan": "每天帮企业人盯紧 PPT 工具、软件与设计动态，附一条能落地的建议",
-    "updated": "2026-11-27",
-    "updatedAt": "2026-11-27 09:24"
+    "updated": "2026-11-30",
+    "updatedAt": "2026-11-30 09:08"
   },
   "days": [
+    {
+      "date": "2026-11-30",
+      "items": [
+        {
+          "time": "09:00",
+          "source": "南方都市报 / 网易新闻（2026-11-28 报道，金山办公 11-26 珠海「真原生，更出彩」WPS AI PPT 汇报季交流会）",
+          "heat": 90,
+          "category": "软件更新",
+          "title": "WPS 演示月活破 6000 万：AI PPT 灵犀模式「圈哪儿改哪儿、边聊边改」，赛道从拼速度转向拼可编辑",
+          "url": "https://www.163.com/dy/article/LCQKFPGU05129QAF.html",
+          "summary": "11 月 26 日金山办公在珠海办 WPS AI PPT 汇报季交流会，演示产品经理徐嘉成透露 WPS 演示月度活跃用户已破 6000 万，并现场演示内测中的灵犀模式：不用在创作初期就想清楚，可随时表达修改，全文改标题时 AI 先读每页形状与字号再逐页改并确认，框选第 7 页数字要求高亮时布局与样式保持不变，实现「圈哪儿改哪儿、边聊边改」。产研负责人陆炜俊回应「都自称可编辑、导出就乱」的行业质疑：一些产品先用大模型生成图片或网页再转换一次，必然折损；WPS 直接调度 Office 底层 API 能力，避免多重转换。官方判断：AI PPT 已从比生成速度、模板数量，转向比内容保真、导出兼容与出稿后的可编辑程度。灵犀模式仍在内测，非全量可用。",
+          "tags": [
+            "WPS AIPPT",
+            "灵犀模式",
+            "可编辑",
+            "月活6000万"
+          ],
+          "reason": "这是年底汇报季最贴国内职场口径的一条硬新闻——6000 万月活说明需求底盘，官方把评价标尺从「几秒出稿」改成「导出后能不能改」，和最近几周 Gamma/Canva 卷保真相印证，给用户一个明确选型标准。",
+          "action": "下次做汇报先别比谁出稿快，拿一份旧 deck 试三件事：改全文标题是否只动文字不动版式、框选局部高亮是否保持样式、导出 PPTX 后能否继续编辑；三项都过再定工具。"
+        },
+        {
+          "time": "09:03",
+          "source": "Microsoft 365 消息中心 MC1558023（365fanatic 转录，2026-11 中旬起推送、11 月底完成）",
+          "heat": 82,
+          "category": "软件更新",
+          "title": "Copilot in PowerPoint 补齐销售场景技能：客户演示、battle card、异议应对，11 月底全球推完",
+          "url": "https://www.365fanatic.com/message-center/MC1558023",
+          "summary": "微软 10 月下旬起在 PowerPoint（Windows/Mac/网页）投放销售向 Copilot 技能，11 月中旬再追加一批，预计 11 月底完成全球推送。新增能力分四组：准备面向客户的演示（销售提案、客户业务回顾、客户组合回顾、投标/RFP 应答）；处理销售数据（给领导的销售复盘、Pipeline 与预测审查、销售数据可视化）；准备销售对话（客户简报、battle card、应对客户异议）；精修现有演示（按新受众改写 pitch、重新设计幻灯片）。入口在 Copilot 的 Add sources, skills, and more → Manage Plugins → Sales 分类，推完后也可从 Choose plugins → Discover plugins 或 Copilot Cowork 左侧 Plugins 启用。需相应 Copilot 授权，无需管理员操作；官方注明技能名称与可用性可能变化。",
+          "tags": [
+            "Copilot",
+            "PowerPoint",
+            "销售技能",
+            "插件"
+          ],
+          "reason": "11-10 记过两款销售技能（领导摘要与 Pipeline 审查），这次 MC1558023 是更大一批、走插件目录分发且覆盖客户提案与异议应对——说明微软把「按岗位打包技能」做成常态入口，做 PPT 从下指令变成调用现成技能包。",
+          "action": "销售岗先在 Copilot 的 Manage Plugins 里开 Sales 分类，拿一份旧 pitch 试「按新受众改写」和「生成 battle card」；技能产出仍要人工核对客户名称与数字，别直接外发。"
+        },
+        {
+          "time": "09:06",
+          "source": "稀土掘金《我实测了 9 个 PPT Skill，路演、汇报、技术分享，各自该用谁？》（检索于 2026-11-30）",
+          "heat": 84,
+          "category": "工具动态",
+          "title": "9 个 PPT Skill 实测筛出 6 个能用的：路演、汇报、培训、大屏各有各的那一个",
+          "url": "https://juejin.cn/post/7712783068037529634",
+          "summary": "作者按真实场景实测 9 个 PPT 生成 Skill，最终留下 6 个并给出对照表：baoyu-skill 适合融资路演、客户产品提案、发布会；大师 skill 适合品牌宣讲、线下沙龙、校友会；huashu-design 适合给领导的工作汇报、述职、项目进度与产品功能演示；GordenPPT 适合新员工培训、制度宣讲、部门例会；ppt-master 适合先给领导看框架和各页标题的初稿阶段；codex-ppt-skill 适合直播大屏、发布会开场、海报式展示。结论是专业提示词决定结果质量，提示词=「说清你要做的事 + 对样式风格的要求」，并推荐补《给大家看的设计书》理解对齐、留白与字号层级。原文以作者实测为主，未做盲测与量化打分。",
+          "tags": [
+            "PPT Skill",
+            "场景选型",
+            "实测",
+            "提示词"
+          ],
+          "reason": "11-26 记的是「Skill 爆发」趋势，这条落到具体哪个 Skill 干哪类活——正好接上把演示拆成可编排 Skill 交给 Agent 调度那条线，对用户是可直接抄的选工具清单。",
+          "action": "按你最常做的那一类汇报对号入座先试 1 个 Skill，别一次铺 6 个；提示词里固定写清场景和风格两段，出稿后拿《给大家看的设计书》那套对齐/留白标准自查一遍。"
+        },
+        {
+          "time": "09:09",
+          "source": "NavXD PPT 生成热门榜 / 趋势榜（数据更新于 2026-11-29）",
+          "heat": 78,
+          "category": "工具动态",
+          "title": "PPT 生成热度榜换座次：Gamma 62 仍居首，Slidev 涨 35.7%，趋势榜 Beautiful.ai 暴涨 55.6%",
+          "url": "https://navxd.com/ai-tools-ranking?cat=ppt-generation&type=trend",
+          "summary": "NavXD 11 月 29 日更新的 PPT 生成两榜给出了和「综合评分榜」不同的视角。热门榜按浏览、点击、收藏等行为指数排序：Gamma 62（+1.4%）第一，WPS AI 48（-17.1%）第二，开源的 Slidev 28（+35.7%）第三。趋势榜按热度增长率排序：Beautiful.ai +55.6% 升至第一，Slidev +35.7% 第二，Gamma +1.4% 第三。榜单为站内行为数据而非盲测评分，且第 4-8 名需付费解锁。对照 11-19 记的综合分榜（WPS AI 4.5 居首），两榜结论明显不同，说明「评分高」和「用户在用」不是一回事。",
+          "tags": [
+            "榜单",
+            "Gamma",
+            "Slidev",
+            "Beautiful.ai"
+          ],
+          "reason": "同一个站点两套口径给出两套座次，正好提醒别把任何单一榜单当选型结论——WPS 评分高但热度掉了 17%，Markdown 路线的 Slidev 两头都在涨，值得单独留意。",
+          "action": "把榜单当线索不当结论：如果你常做技术分享，顺手试一次 Slidev（Markdown 写、可导 PDF/PPTX）；做品牌一致的对外提案，试 Beautiful.ai 的 Smart Slides，再按自己的真实 deck 验收。"
+        },
+        {
+          "time": "09:12",
+          "source": "toolsground.io《Gamma Alternatives in 2026: Plans, Limits, and Fit》（2026-11-28 抓取各官网定价页）",
+          "heat": 80,
+          "category": "行业新闻",
+          "title": "9 款 AI 演示工具定价横评：Tome 官网返回 404，计费单位分化成积分、席位与「无限」三派",
+          "url": "https://toolsground.io/blog/gamma-alternatives-2026",
+          "summary": "作者 11 月 28 日逐页抓取 Gamma、Beautiful.ai、Pitch、Canva、Copilot、Gemini、Plus AI、Prezi、SlidesAI 的定价或帮助页。Gamma：免费 400 积分不回补、Plus $9/月（1500 积分/月）、Pro $18/月（4000 积分）、Ultra $90/月（20000 积分），年付最多省 28%，API 在所有档位按积分消耗。Beautiful.ai 无免费档、14 天试用需信用卡，Pro 年付 $14.50/月且自称 AI 内容生成无限；Pitch 用欧元定价、团队共用积分池；Prezi 标准档 500 积分；Canva 用额度倍数而不公开积分数；微软与谷歌把 deck 放到你可能已在付的席位上。特别记录：tome.app 当天返回 HTTP 404，因此该页未引用任何 Tome 套餐。页面提示部分官网默认展示年付价，月付金额可能未显示。",
+          "tags": [
+            "定价",
+            "Tome",
+            "Gamma",
+            "选型"
+          ],
+          "reason": "Tome 官网 404 是赛道洗牌的一个实锤信号，跟 9 月记的「Tome 退出 AI 演示赛道」对上；九款工具的计费单位分化，也解释了为什么「哪个便宜」没有统一答案。",
+          "action": "选型先算你自己的账：高频出稿看「积分是否够一个月」，团队用看「席位是否已在付」，品牌 deck 看「是否含无限生成」；别被年付月均价迷惑，先按月付试一个月。"
+        },
+        {
+          "time": "09:15",
+          "source": "Noxi《AI Video Presentation Maker (2026)》（2026-11-29 逐页核查各家官方页，非盲测排名）",
+          "heat": 83,
+          "category": "设计趋势",
+          "title": "演示交付多出一种形态：一份 deck 加一条旁白视频，从「开会讲」变成「发链接自己看」",
+          "url": "https://noxi.ai/blog/ai-video-presentation-maker",
+          "summary": "11 月 29 日 Noxi 核查各家官方页后发现：被问到「用一个主题生成演示再生成旁白视频」时，ChatGPT 给的是两工具链——Gamma 出 deck、Synthesia 把 PPTX 与演讲者备注转成旁白；Gamma 官方导出列表只有 PDF、PNG、PowerPoint、Google Slides，没有视频。想要 MP4 文件当天可用的四条路：HeyGen 导出带虚拟形象的 MP4、Synthesia 从 Starter 档可下载、Canva 免费档支持最长 30 分钟 MP4、PowerPoint 自带 File > Export > Create a Video 用自己录的旁白。Noxi 自己支持一次请求同时出 deck 与带字幕旁白视频、以文档链接分享，但 MP4 下载尚未开放。作者声明这是官方页面核查、非实测排名，且自己是被比较的六条路线之一、未参与打分。",
+          "tags": [
+            "视频演示",
+            "旁白",
+            "交付形态",
+            "Gamma"
+          ],
+          "reason": "以前雷达记的都是「deck 本身」，这次是交付形态变化——同一份内容要同时覆盖到场听众和没空开会的人，PPT 不再是唯一终点；对用户是真实会碰到的加急需求。",
+          "action": "下次汇报多问一句「没来的人怎么看」：时间紧就用 PowerPoint 自带的 Create a Video 录一遍旁白，或把演讲者备注交给 Canva/Synthesia 配音；发视频前先确认导出的是 MP4 还是只能发链接。"
+        },
+        {
+          "time": "09:18",
+          "source": "YouMind 博客《把调研 PDF 变成融资路演与战略汇报 PPT：先定主线，再逐页讲清判断》（检索于 2026-11-30）",
+          "heat": 79,
+          "category": "教程观点",
+          "title": "PDF 转路演 PPT 的四项核对：每个关键数字标回原始页码，没核对过的 AI 估算绝不进财务页",
+          "url": "https://youmind.com/blog/ai-pitch-deck-and-strategy-presentation-from-pdf-workflow",
+          "summary": "文章给出从调研 PDF 到路演/战略汇报 deck 的顺序：先把塞了几个议题的页面拆开，让顶部大标题直接写出由 PDF 数据支撑的核心判断；再回原 PDF 逐项核对市场规模、收入预测、时间节点与样本范围，在画板里给每个关键数字标上原始 PDF 页码；调完幻灯片顺序后再复核数字是否仍对应正确的页码、指标口径、计量单位与日期。做战略汇报除了写要做什么，还要明说「准备放弃什么」，别只列愿望清单；最后全屏过一遍「淡入」「推入」切换，把密集表格和细枝末节挪进问答备查页。临时补稿可把 PDF 直接传进 GPT Image 2 Slides（最大 50 MB，支持 PDF/Markdown/TXT/HTML/图片）出草稿；作者强调没核对过的 AI 估算绝不能混进财务页或市场规模页。",
+          "tags": [
+            "路演PPT",
+            "PDF转PPT",
+            "事实核查",
+            "数据溯源"
+          ],
+          "reason": "和 11-20 的「汇报前必查三件事」同源但更狠——直接给到「页码级溯源」这个可执行动作，正好接上 WPS 今天讲的「内容保真」，说明工具再强最后一公里还是人对数字负责。",
+          "action": "把原始资料页码写进 PPT 备注或画板，逐页核对口径、单位、日期三项；战略汇报每页问一句「准备放弃什么」，答不上来就先别写这页。"
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "items": [
