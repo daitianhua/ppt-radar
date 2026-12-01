@@ -2,10 +2,134 @@ window.PPT_RADAR = {
   "site": {
     "name": "PPT 每日雷达",
     "slogan": "每天帮企业人盯紧 PPT 工具、软件与设计动态，附一条能落地的建议",
-    "updated": "2026-11-30",
-    "updatedAt": "2026-11-30 09:08"
+    "updated": "2026-12-01",
+    "updatedAt": "2026-12-01 09:17"
   },
   "days": [
+    {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "time": "09:00",
+          "source": "亚马逊官方 Newsroom（2026-11-30）/ 财联社·腾讯新闻",
+          "heat": 95,
+          "category": "行业新闻",
+          "title": "AWS re:Invent 甩出 Quick Slides：人和 AI 智能体在同一个文件里改稿，正面挑战 Office 三件套",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "summary": "11 月 30 日 re:Invent 首日，AWS 公布 Quick Docs、Quick Sheets、Quick Slides，按“智能体优先”架构设计：智能体有独立光标，能更新数据、回复评论、留带来源链接的修订建议；幻灯片可连 S3、Aurora、CRM 等实时数据，数字变了就提示改稿。Quick Docs 12 月客户预览，Sheets 与 Slides 2027 年 1 月预览。",
+          "tags": [
+            "AWS",
+            "Quick Slides",
+            "智能体共编",
+            "Office"
+          ],
+          "reason": "今天最硬的一条：办公三件套第一次被“人和智能体同文件协作”的架构正面挑战，做汇报的人未来一年会多一个入口。",
+          "action": "挑一份每周都要改数字的稿子，等 Quick Slides 预览开放后试“数据变了→自动提示改哪页”，同时核对统计口径，别只看图表更新。"
+        },
+        {
+          "time": "09:02",
+          "source": "Microsoft 365 消息中心 MC1556104（Merill 存档，11 月 16 日发布）",
+          "heat": 86,
+          "category": "软件更新",
+          "title": "PowerPoint 里的 Copilot 插件完成全球推送：技能与连接器直接进演示工作流",
+          "url": "https://mc.merill.net/message/MC1556104",
+          "summary": "官方消息：11 月中启动、11 月底完成全球 GA，覆盖 Windows、Mac 与网页版 PowerPoint。用户可在 Copilot 中发现并使用管理员放行的插件，把外部服务的能力和信息带进做稿流程；管理员需到 M365 管理中心审查和管控访问，官方标注无合规影响。",
+          "tags": [
+            "PowerPoint",
+            "Copilot",
+            "插件",
+            "管理员"
+          ],
+          "reason": "11 月底刚收尾，和此前“插件目录上线”是同一条线的落地——以后做 PPT 的技能像 App 一样按需装，但装什么由单位说了算。",
+          "action": "先问管理员单位放行了哪些插件；做稿时别默认 Copilot 用的是外部数据，引用前核对来源和权限。"
+        },
+        {
+          "time": "09:04",
+          "source": "Recraft 官方博客（2026-11-30，含免费 ChatGPT 账号六条请求实测）",
+          "heat": 90,
+          "category": "工具动态",
+          "title": "Recraft 插件进 ChatGPT：一句话拿到真 SVG，PPT 里的图标不用再手抠",
+          "url": "https://www.recraft.ai/blog/how-to-use-recraft-in-chatgpt",
+          "summary": "11 月 30 日官方教程：装插件→连 Recraft 账号→对话里 @Recraft，向量模型即可返回可下载的 SVG；还能把 PNG/JPG 转矢量、去背换背景、放大、按已存风格名复用。免费 ChatGPT 账号可用，但每次调用消耗 Recraft 积分（V4.1 矢量图 4 积分，去背/矢量化 1 积分），免费档图片公开且不可商用。",
+          "tags": [
+            "Recraft",
+            "ChatGPT",
+            "SVG",
+            "可编辑素材"
+          ],
+          "reason": "PPT 里最费时的图标插画终于能在聊天里直接生成可编辑矢量，但“免费档不可商用”是硬坑，接私活尤其要留意。",
+          "action": "用 @Recraft 加“give me the SVG file”明确指定格式；客户项目换付费档再下载，拿到 SVG 用文本编辑器确认有 path 元素。"
+        },
+        {
+          "time": "09:06",
+          "source": "Product Hunt AI Presentation Software 分类页（2026-11-30 更新）",
+          "heat": 80,
+          "category": "工具动态",
+          "title": "Product Hunt 11/30 更新演示工具榜：新上架的不再是“出稿器”，而是会演讲、会干活的代理",
+          "url": "https://www.producthunt.com/categories/ai-presentation-software",
+          "summary": "榜单基于 47 款产品、352 条评价，Gamma 4.5（78 评）与 Pitch 4.5 仍居前；本月新上架的 Cedric AI 主打“AI 上台演示、参会并干活”，Pitch Avatar 做数字人演讲代理，Folio 定位“加强版 Claude for PowerPoint”，PageOn.ai 自称超越幻灯片的视觉沟通工具。",
+          "tags": [
+            "Product Hunt",
+            "数字人演讲",
+            "AI 代理",
+            "选型"
+          ],
+          "reason": "新工具的方向变了——不是更快出页，而是替你讲、替你跟、替你更新，这条线接下来会直接影响汇报形态。",
+          "action": "先别急着换主力工具；把“AI 上台/数字人”列成观察项，真要试就用在内部复盘会，别拿客户提案当试验田。"
+        },
+        {
+          "time": "09:08",
+          "source": "北京尧图网络科技（2026-11-30 发布）",
+          "heat": 84,
+          "category": "设计趋势",
+          "title": "反“AI 塑料感”的新做法：把“高级感”翻译成色值字号，让脚本渲染而不是让模型抽盲盒",
+          "url": "http://www.sheratonhq.com/news/170737",
+          "summary": "11 月 30 日长文给了一套工程化流程：AI 只出大纲和内容指令，人把“高级感/现代感/可信赖”翻译成具体色值、字号、行距、页边距，再让脚本渲染成标准 pptx。文中给出商务专业、学术冷静、科技极简、生活方式四套色板，并强调“结构性可编辑”——文本框是文本框、图表是图表，改一处不会牵连全页。",
+          "tags": [
+            "设计规范",
+            "脚本渲染",
+            "可编辑",
+            "去 AI 味"
+          ],
+          "reason": "和最近头部工具卷“可编辑”是同一方向：年底的选型标尺已从“好不好看”变成“改得动不动、规范能不能固化”。",
+          "action": "建一张自己的设计规范表（主色/强调色/正文字号/页边距各一项），下次让 AI 出稿时把这张表一起贴进提示词。"
+        },
+        {
+          "time": "09:10",
+          "source": "华中农业大学外国语学院（2026-11-30 发布，11-27 工作坊）",
+          "heat": 76,
+          "category": "教程观点",
+          "title": "教授的 AI 演示课：先让 ChatGPT 出插图，再回 PowerPoint 亲手改；动画只用来提醒重点",
+          "url": "https://fld.hzau.edu.cn/info/1042/16481.htm",
+          "summary": "11 月 27 日工作坊，Sven Tarp 教授以自己 50 多场讲座幻灯片为例，主张别套现成模板、从零设计；用 ChatGPT 生成插图后再回 PowerPoint 调色、加动画和排版。他直言 AI 回答常带西方主流视角偏差，“人类感官示意图”连错几次，靠专业判断反复提示才改对；动画切换只在强调重点、唤回注意力时用，不能堆特效，还提醒 AI 画像要做到“像画不像真人”。",
+          "tags": [
+            "学术汇报",
+            "AI 插图",
+            "事实核查",
+            "动画克制"
+          ],
+          "reason": "难得有“人文学科教授+AI 实操”的视角：AI 出图快，但常识和立场得人把关，这比工具测评更值得记。",
+          "action": "AI 生成的示意图逐张查事实与立场；动画只给关键页留 1–2 处，其余全删。"
+        },
+        {
+          "time": "09:12",
+          "source": "智信不熬夜（2026-11-28，6 款 AI PPT 工具统一素材实测；含厂商推广内容）",
+          "heat": 78,
+          "category": "教程观点",
+          "title": "6 款工具同素材实测后的共识：先把 AI 初稿“校事实→调结构→最后调视觉”，交付一定留可编辑源文件",
+          "url": "http://baijiahao.baidu.com/s?id=1883076730142096980&wfr=spider&for=pc",
+          "summary": "用同一份约 1.2 万字立项报告、24 页扫描课件和 300 字口头需求，按内容逻辑 30%、长文处理 20%、可编辑 20%、导出 15%、配图 15% 打分。结论落到三步：逐页核数字、时间点、专有名词，原文没有的表述删掉；先改大纲再改单页最后统一配色；导出标准 pptx，确认文字图表形状都能点开改。（文中带产品推广，方法可参考、排名需谨慎。）",
+          "tags": [
+            "实测横评",
+            "事实核查",
+            "改稿顺序",
+            "pptx"
+          ],
+          "reason": "排名部分有推广味，但“先校事实、后调结构、最后动视觉”这条顺序是真能直接用的，尤其适合赶稿的晚上。",
+          "action": "把这三步存成交付前检查清单；汇报前确认手里的 pptx 能临时改数字，不然别上台。"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "items": [
