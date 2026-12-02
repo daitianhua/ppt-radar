@@ -2,10 +2,134 @@ window.PPT_RADAR = {
   "site": {
     "name": "PPT 每日雷达",
     "slogan": "每天帮企业人盯紧 PPT 工具、软件与设计动态，附一条能落地的建议",
-    "updated": "2026-12-01",
-    "updatedAt": "2026-12-01 09:17"
+    "updated": "2026-12-02",
+    "updatedAt": "2026-12-02 09:10"
   },
   "days": [
+    {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "time": "09:00",
+          "source": "Signal Over Noise（2026-11-30）/ IncWorx 管理员指南",
+          "heat": 92,
+          "category": "软件更新",
+          "title": "PowerPoint 模型切换器可直接选 Claude：12 月 9 日 EU/UK/EFTA 默认全开",
+          "url": "https://signalovernoise.at/posts/2026/11/30/how-to-use-claude-in-copilot",
+          "summary": "PowerPoint 里 Home → Copilot 打开面板、处于编辑模式后，聊天框的模型下拉可选 Auto / ChatGPT / Claude，商用 Copilot 订阅即可，选择只在该会话有效、关闭后回到 Auto。12 月 9 日起，欧盟、欧洲自由贸易区与英国职场若 IT 未做选择，Anthropic 模型默认改为“所有用户”；此前把 Claude 限制在 Word/Excel/PPT 的租户也会一并放开。管理员需到 M365 管理中心 → Copilot → 设置 → 作为微软子处理商的 AI 供应商 → Anthropic 明确保存选择。目前 Claude 在 Copilot 中的处理仍在欧盟数据边界之外，年底前才会进入。",
+          "tags": [
+            "PowerPoint",
+            "Copilot",
+            "Claude",
+            "模型切换"
+          ],
+          "reason": "做 PPT 时换模型不再是管理员才能碰的黑箱——同一份稿子用不同模型跑一遍，差异马上能看见；但对欧洲团队这是默认开启的合规变动。",
+          "action": "先在一份熟稿上用 Auto 和 Claude 各跑一次，对比版式遵循和事实准确度；单位有欧盟业务的，12 月 9 日前让管理员把 Anthropic 选项显式保存，别等默认生效。"
+        },
+        {
+          "time": "09:02",
+          "source": "TechOrCoffee / UC Today（2026-12-01）",
+          "heat": 85,
+          "category": "软件更新",
+          "title": "Copilot 独立席位正式开卖：不用先买 M365 底包，做 PPT 的进入门槛变了",
+          "url": "https://techorcoffee.com/blog/microsoft-365-copilot-drops-its-base-plan-requirement",
+          "summary": "12 月 1 日起，Microsoft 365 Copilot（$30/人/月）与 Copilot Business（$21/人/月，最多 300 人）作为独立 SKU 开售，不再要求先买合格 M365 底包，覆盖商业、教育、政府与非营利客户及 CSP 渠道。旧版带 (add-on) 的套餐同日起停止通过 CSP 新售，老客户可续订、无需迁移； Copilot 体验仍依赖用户已获授权的 M365 应用。12 月 31 日前 CSP 渠道有两条促销：Business Basic + Copilot Business Bundle 减 25%，单独 Copilot Business 年付减 15%。",
+          "tags": [
+            "Copilot",
+            "定价",
+            "独立席位",
+            "M365"
+          ],
+          "reason": "买助手不再必须先买套件，做 PPT 的工具采购顺序真的反过来了；但“独立席位”不等于独立办公软件，这个坑要说清。",
+          "action": "要加席位就赶在 12 月 31 日前问供应商那两档促销；下单前确认团队是否已有对应 M365 授权，否则 Copilot 生成完 PPT 也打不开。"
+        },
+        {
+          "time": "09:04",
+          "source": "百家号《2026年12月2日 AI 工具盘点》（2026-12-02 08:19）",
+          "heat": 82,
+          "category": "行业新闻",
+          "title": "AI 进入“务实期”：小模型把大活干明白，PPT 工具的底层成本还要往下走",
+          "url": "https://baijiahao.baidu.com/s?id=1883421576881005750&wfr=spider&for=pc",
+          "summary": "12 月 2 日盘点指出风向从拼参数转向拼成本与落地：阶跃星辰 12 月 1 日发布 Step 5，总参数 600B、只激活 27B，单任务输出 Token 少 53%、API 成本降 36%，支持 100 万 Token 上下文；百度文心 Unlimited SVG 仅 0.5B 激活参数就能实时生成上万 Token 的矢量图；IBM 开源 Granite Docling V2，500M 版单卡每秒转 18.49 页文档。结论是“小模型干大活”从口号变现实。",
+          "tags": [
+            "小模型",
+            "API 成本",
+            "Step 5",
+            "Docling"
+          ],
+          "reason": "PPT 工具卖多少钱、额度给多少，最终由底层推理成本决定。这轮降价传导到做稿工具，只是时间问题。",
+          "action": "别急着为“无限额度”续年费；把常用工具的每月额度用量记两周，等这波降价传导后再决定是否升级档位。"
+        },
+        {
+          "time": "09:06",
+          "source": "Product Hunt AI Presentation Software 分类榜（2026-12-01 更新）",
+          "heat": 80,
+          "category": "工具动态",
+          "title": "演示工具榜扩到 48 款：AskDeck 打电话交 PPT＋旁白视频，PaneFlow 让智能体做真动画",
+          "url": "https://www.producthunt.com/categories/ai-presentation-software?page=2",
+          "summary": "榜单 12 月 1 日更新，基于 352 条评价、收录 48 款产品。Gamma 4.5（78 评）、Pitch 4.5 仍居前；新面孔里 AskDeck 主张“打给 AI 就拿到一份 PowerPoint 和带旁白的视频”，PaneFlow 让 AI 智能体搭真正的动画幻灯片而不只是文字，Slidey 主打首个移动端友好，Presenton 支持本地生成、自带 UI 与 API，GeneratePPT 直接把“反臃肿”写进定位。",
+          "tags": [
+            "Product Hunt",
+            "旁白视频",
+            "AI 动画",
+            "本地生成"
+          ],
+          "reason": "新工具不再只争“出页快”，而是往交付形态上走——一份 deck 同时要能讲、能动画、能离线。选型标准得跟着换。",
+          "action": "先按最终交付物筛：要给不能到场的人看，试带旁白视频的；涉密材料只看本地生成类。新工具一律先用内部周会试水。"
+        },
+        {
+          "time": "09:08",
+          "source": "腾讯新闻 AI 早报（2026-12-02）/ 火山引擎 12 月 1 日公告",
+          "heat": 83,
+          "category": "工具动态",
+          "title": "豆包 Seed TTS 3.0 上线：1000+ 音色、80+ 情感标签，PPT 旁白不用自己录了",
+          "url": "https://news.qq.com/rain/a/20261202A058O100",
+          "summary": "火山引擎 12 月 1 日发布新一代豆包语音合成模型 Seed TTS 3.0，已在即梦、剪映、LibTV、TapNow 上线，API 通过火山引擎开放。原生支持 80 多种情感标签，可控制“委屈”“兴奋”“压低声音”等细节；1000 多个官方音色覆盖 100 多种语言和 17 种中文方言，跨语种保持同一音色。定价 1.5 元/万字符，按量计费。",
+          "tags": [
+            "Seed TTS 3.0",
+            "AI 旁白",
+            "配音",
+            "剪映"
+          ],
+          "reason": "给客户或培训用的 deck 常要配一版讲解音频，以前自己录最费事；现在按字符计费，成本几乎可以忽略。",
+          "action": "把讲稿先压到每页 40-60 字再合成，选一个音色全篇用到底；涉及客户数据的讲稿别直接传公有云接口，先脱敏。"
+        },
+        {
+          "time": "09:10",
+          "source": "Slidesgo《Presentation Design Trends 2026》（2026-12-02 更新）",
+          "heat": 78,
+          "category": "设计趋势",
+          "title": "2026 设计趋势补上硬指标：Transformative Teal 年度色，正文 24pt 起、标题 44-64pt",
+          "url": "https://slidesgo.com/slidesgo-school/ai-presentations/presentation-design-trends-2026",
+          "summary": "12 月 2 日更新的十大趋势里，排版与配色给了可执行数字：一页一个大标题、正文 24-32pt、最多两套字体；年度色 Transformative Teal 配暖中性/大地棕/自然绿/深紫，实际做时用“背景＋表面＋正文＋两个强调色”五色阶；无障碍要求正文不小于 24pt、标题 44-64pt，正文对比度 4.5:1、标题 3:1。其余趋势包括柔和几何形、每图只讲一个结论的数据叙事、非对称留白与层次。",
+          "tags": [
+            "设计趋势",
+            "字号基线",
+            "年度色",
+            "无障碍"
+          ],
+          "reason": "“高级感”这类词终于被翻译成色值和字号，AI 出稿后拿来当验收清单最省事。",
+          "action": "把 24pt 正文、44-64pt 标题、4.5:1 对比度写进自己的模板规范；AI 生成完先跑这三条，再谈美化。"
+        },
+        {
+          "time": "09:12",
+          "source": "Causo Hub（2026-11-30 更新）",
+          "heat": 86,
+          "category": "教程观点",
+          "title": "2026 AI 路演 PPT 的 5 页改法：删掉“专有模型”，补上推理成本和 evals 页",
+          "url": "https://hub.causo.ai/guides/seed-pitch-deck-for-ai-startups-2026",
+          "summary": "11 月 30 日更新的指南指出 AI 路演稿有五页必须重写：护城河页改讲工作流所有权、自有数据飞轮和以月计的切换成本；单位经济页要拆出单次推理成本、扣推理后毛利，并加一行“Token 再降 5 倍”的敏感性；新增“为什么大厂不会自己做”页，只能写一条结构性理由；新增可靠性与 evals 页（领域评测分、幻觉率、SLO、红队修复数）；数据页改看 4 周留存、付费试点转化和首次见效天数。引用 a16z 数据：两年内推理成本从每百万 Token 30 美元降到 5 美元以下。建议删掉多级 TAM 金字塔、塞满所有 AI 工具的竞品矩阵和“五阶段 GTM”路线图。",
+          "tags": [
+            "路演稿",
+            "AI 创投",
+            "evals",
+            "叙事结构"
+          ],
+          "reason": "不只是融资圈的事：给领导汇报 AI 项目也能照抄这套——别写“我们用了大模型”，写清楚省了多少、错多少、别人为什么抄不走。",
+          "action": "下次做 AI 相关汇报，把“技术领先”那页换成成本+评测两页；标题写成结论，一个图表只讲一个判断。"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "items": [
