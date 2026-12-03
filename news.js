@@ -2,10 +2,134 @@ window.PPT_RADAR = {
   "site": {
     "name": "PPT 每日雷达",
     "slogan": "每天帮企业人盯紧 PPT 工具、软件与设计动态，附一条能落地的建议",
-    "updated": "2026-12-02",
-    "updatedAt": "2026-12-02 09:10"
+    "updated": "2026-12-03",
+    "updatedAt": "2026-12-03 09:13"
   },
   "days": [
+    {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "time": "09:00",
+          "source": "腾讯云开发者社区（2026-12-02 14:29）",
+          "heat": 84,
+          "category": "软件更新",
+          "title": "不坑盒子 2026.12.02 大更新：PPT/Word 去 VSTO 依赖、秒开文档，图片编辑替掉去背景",
+          "url": "https://cloud.tencent.com/developer/article/2799750",
+          "summary": "12 月 2 日发布的 2026.12.02 版本带来 20 多项更新：不再依赖微软 VSTO 运行库，WPS 用户不用再单独装 VSTO、安装不再卡在 85%，老版可平滑在线升级；只装这一个插件时，文档打开快到看不到加载界面。Word/Excel/PPT 新增「图片编辑」，用画笔选色控制去背景范围，另有翻转、裁剪、滤镜调色、卡片包装、标注、涂抹打码，原 PPT「去背景」即将下线；智能助手能感知文档内容并用自然语言交办事务；还加了发票识别、讲座交互答题、远程长文本输入优化。文中说明：除单独标注 WPS 外，功能同时覆盖微软 Office 与 WPS 两套件。",
+          "tags": [
+            "不坑盒子",
+            "WPS",
+            "PPT插件",
+            "图片编辑"
+          ],
+          "reason": "天天在 Office/WPS 里抠图改图的人，这次是少见的「加载更快＋不用装运行库＋去背景换代」实用更新，而且微软和 WPS 双覆盖。",
+          "action": "先在内部周会的 PPT 上试新「图片编辑」，别继续依赖即将下线的旧「去背景」；WPS 用户走在线平滑升级，不要卸载重装。"
+        },
+        {
+          "time": "09:02",
+          "source": "So Yesterday AI（2026-12-01）",
+          "heat": 88,
+          "category": "工具动态",
+          "title": "Gamma 5 第三方复盘：先问清楚再出稿，还能把公司设计系统整套管进去",
+          "url": "https://so-yesterday.ai/digests/2026-12-01/gamma-5-launches-with-unique-visual-styles-eliminating",
+          "summary": "12 月 1 日的复盘指出 Gamma 5 改了底层设计逻辑：不再套单一通用模板，而是给每份 deck 从零生成独特视觉风格；新增交互规划阶段，agent 在生成前先问澄清问题；可上传公司自有设计系统（HTML/CSS）作为持久主题，被点评为「企业侧最相关」的功能——直接解决品牌合规这个挡住 AI 工具进客户现场的老问题。复盘同时泼冷水：产品演示没回答「独特是否等于合适」，复杂品牌架构和紧工期下「聊天改风格」能否真控制住也未验证。",
+          "tags": [
+            "Gamma 5",
+            "设计系统",
+            "品牌合规",
+            "去AI味"
+          ],
+          "reason": "「AI 味」真正卡人的不是好不好看，而是过不了品牌关。能把自己的设计规范整套管进去，才算从玩具变生产工具。",
+          "action": "拿公司最严的那套品牌规范（不是最松的）去试 Gamma 5，看能不能过法务和领导的眼睛；先拿内部材料试，别一上来用在客户现场。"
+        },
+        {
+          "time": "09:04",
+          "source": "Geeky Gadgets（2026 年 12 月上旬）",
+          "heat": 85,
+          "category": "软件更新",
+          "title": "Copilot 自定义技能可存档复用了：同一份周会 PPT 流程，@ 一下就能再跑一遍",
+          "url": "https://www.geeky-gadgets.com/microsoft-copilot-nine-new-features",
+          "summary": "报道梳理了九项 Copilot 新能力：Chat 里可把一套指令存成「自定义技能」——附上样例、说明格式和计算方式后保存，下次新建对话输入 @ 选技能、挂上新材料即可复用，可下载 ZIP 或编辑描述说明，需高级许可；Workspaces 把人和参考文件放一起，可生成思维导图、信息图、学习指南和播客式音频概览，基础版人人可用，但生成文档/演示/工作簿要高级订阅；Office in Copilot 已 GA，PowerPoint 内嵌完整功能区与批注窗格，可在 Copilot 里改单页、实时协作、直接演示不跳出；GPT 6.2 Sol 已进入模型选择器。",
+          "tags": [
+            "Copilot",
+            "自定义技能",
+            "Workspaces",
+            "Office in Copilot"
+          ],
+          "reason": "每月都要做的汇报，最值钱的不是工具快，而是把「这次怎么做的」存下来下次直接调用——从每次重新生成转向攒自己的流程资产。",
+          "action": "下次做完固定格式的月报 PPT，把样例和格式要求存成技能；下个月 @ 技能＋新材料直接出稿，再人工核对数字。"
+        },
+        {
+          "time": "09:06",
+          "source": "PR Newswire / AI In Context（2026-12-02）",
+          "heat": 78,
+          "category": "行业新闻",
+          "title": "GovAI 拿到 1000 万美元 A 轮：文档智能体按「年费全员」卖，不按席位收钱",
+          "url": "https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html",
+          "summary": "12 月 2 日，面向地方政府的 AI 工作平台 GovAI 宣布累计融资 1800 万美元，其中 1000 万美元 A 轮由 Inovia Capital 领投，北美 200 多家地方政府在用。同步上线三个智能体：员工报告智能体（跨部门凑材料、按议会格式起草、标出缺什么）、公共记录请求智能体（搜索范围内系统、列出结果、建议脱敏，由办事员逐条批准）、无障碍智能体（修 PDF 让屏幕阅读器可读并记录每次改动）。计费是一个年费覆盖全员、没有按席位和用量账单；智能体权限镜像使用者本人权限，操作留日志，数据留在美加且不用于训练。",
+          "tags": [
+            "GovAI",
+            "融资",
+            "文档智能体",
+            "无障碍"
+          ],
+          "reason": "做 PPT 的人关注「按席位还是按年费」——这类定价和「人审批、机器出草稿」的权限设计，正在成为企业 AI 工具的标配样板。",
+          "action": "单位采购 AI 办公工具时，把按席位、按年费、按用量三种账摆一起算；凡涉及对外发布的材料，坚持留一道人工批准，别让智能体直接发。"
+        },
+        {
+          "time": "09:08",
+          "source": "Graphic Design Eye（2026 演示设计趋势）",
+          "heat": 76,
+          "category": "设计趋势",
+          "title": "2026 演示设计 17 趋势里最能用的一条：非对称版式＋故事化信息图",
+          "url": "https://graphicdesigneye.com/presentation-design-trends",
+          "summary": "该文列出 2026 年演示设计 17 条趋势，其中五条最易落地：有目的的极简（留白不是空，一页一强图、一色两字体）、粗体排版当视觉驱动（标题用全大写或厚重衬线，字大就能少写字）、色彩心理学与暖色渐变回归（蓝=信任、红=能量、橙=温暖，但别混太多）、动态非对称版式（一侧文字一侧图、标题偏轴，适合叙事但别变乱）、故事驱动信息图（把数据做成有开头中间结尾的旅程，配图标插画讲因果，而不是只摆图表）。",
+          "tags": [
+            "设计趋势",
+            "非对称版式",
+            "信息图",
+            "粗体排版"
+          ],
+          "reason": "比「今年流行什么色」更有用的是这两条：版面不再四平八稳，数据要从「摆出来」变成「讲出来」。",
+          "action": "下一份汇报挑一页关键数据，把原图表改成「背景→变化→结论」三段信息图；标题换成结论式粗体大字，正文再删三成。"
+        },
+        {
+          "time": "09:10",
+          "source": "LinkedIn Pulse / Jamal K.（2026 年秋）",
+          "heat": 87,
+          "category": "教程观点",
+          "title": "投资人为什么无视 Gamma/ChatGPT 做的路演稿：不是用了 AI，是看不出你想过什么",
+          "url": "https://www.linkedin.com/pulse/before-you-send-your-ai-pitch-deck-read-jamal-k-aca-vokrc",
+          "summary": "文章汇总多位投资人的公开观点：Graham & Walker 的 Leslie Feinzaig 把 AI 路演稿形容为「一大片堆满空话的雷同」；+VC 的 Hasan Haider 说收到的稿子「结构、页面、语气都一样」；天使投资人 DC Palter 指出 AI 稿总想什么都讲（三个产品、四类客户、两种模式挤进 12 页）；Cocoon Capital 的 Michael Blakey 说「几乎能看出顶上那个 Claude 提示词」。四条病根：没有单一叙事、用套话代替清楚、不匹配投资人的投资主题、听起来和所有人一样。Feinzaig 秋季在 LinkedIn 做的自选投票中，72% 受访 VC 表示会先用 AI 读稿。",
+          "tags": [
+            "路演稿",
+            "AI味",
+            "投资人视角",
+            "叙事"
+          ],
+          "reason": "这条对任何「给决策者看的 PPT」都成立：排版越精致，越容易把「没想清楚」盖住。而且对面很可能也用 AI 在审你的稿。",
+          "action": "发出去前先自问三句：这份稿子主张什么、我主动放弃了什么、为什么是这位观众。三句答不上来，先别精修版式。"
+        },
+        {
+          "time": "09:12",
+          "source": "HubSite 365（2026-12）",
+          "heat": 81,
+          "category": "教程观点",
+          "title": "把 PDF 报告交给 PowerPoint Copilot：不是转页面，是重组成可编辑的稿",
+          "url": "https://www.hubsite365.com/en-ww/news/crm-pages/best-ai-presentation-makers-turning-a-pdf-into-slides.htm",
+          "summary": "指南说明了 Copilot 在 PowerPoint 里的正确用法：把 PDF 作为来源上传，明确告诉它受众、目的、语气和大致页数，让它提炼主题并给出带标题和支撑文字的幻灯片结构——产出是可编辑的初稿，而不是把 PDF 每页贴成图片。生成后必须逐项核查数字、引语、图表解读和结论；扫描页、复杂表格、图片多的文档尤其要盯。带品牌的文件转演示需要 Microsoft Copilot 工作许可，普通许可不一定够。",
+          "tags": [
+            "PowerPoint",
+            "Copilot",
+            "PDF转PPT",
+            "事实核查"
+          ],
+          "reason": "「文档转 PPT」最常被用错成截图式转换，结果一页也改不动。说清楚受众和目的，才能拿到能改的初稿。",
+          "action": "下次拿报告做汇报，别点「PDF 转 PPT」，改在 PowerPoint 里开 Copilot 附 PDF，输入「给领导的 10 页结论式汇报，结尾带建议」，生成后逐个数字回原文核对。"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "items": [
