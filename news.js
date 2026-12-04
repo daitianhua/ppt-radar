@@ -2,10 +2,134 @@ window.PPT_RADAR = {
   "site": {
     "name": "PPT 每日雷达",
     "slogan": "每天帮企业人盯紧 PPT 工具、软件与设计动态，附一条能落地的建议",
-    "updated": "2026-12-03",
-    "updatedAt": "2026-12-03 09:13"
+    "updated": "2026-12-04",
+    "updatedAt": "2026-12-04 09:13"
   },
   "days": [
+    {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "time": "09:00",
+          "source": "Mistral 官方更新日志（2026-12-03，This Month In AI 收录）",
+          "heat": 86,
+          "category": "工具动态",
+          "title": "Mistral 上线 Vibe Slides：在 Vibe Work 里直接生成、精修并交付 PowerPoint",
+          "url": "https://thismonthinai.com/updates/mistral-ai/2026-12",
+          "summary": "12 月 3 日 Mistral 官方更新日志新增 Vibe Slides，作为 Vibe Work 的一项产品能力，用户可在同一个工作区里生成、反复精修并交付 PowerPoint 演示文稿。这是 Mistral 12 月两项发布中唯一直接面向办公产出物的功能（另一项是开发者用的 Workflows SDK v4）。目前公开信息只确认了「生成—精修—交付」这条主链路，导出保真度、模板跟随和可用范围等细节尚未披露。",
+          "tags": [
+            "Mistral",
+            "Vibe Slides",
+            "PowerPoint",
+            "新工具"
+          ],
+          "reason": "又一家基础模型厂商把「直接出 PPT」塞进自己的工作区，说明模型公司不满足于只卖 API，开始抢办公产出的最后一公里。",
+          "action": "先观望，不急着迁移现有流程；等官方放出导出与模板细节后，拿一份旧的部门汇报试跑，重点看能否在 PowerPoint 里继续编辑。"
+        },
+        {
+          "time": "09:02",
+          "source": "Builderoom（2026-12-03 上线收录）",
+          "heat": 84,
+          "category": "工具动态",
+          "title": "Pitches AI 上线：丢一个网址或 PDF，直接出 12 页融资路演稿",
+          "url": "https://www.builderoom.com/en/product/pitches-ai-pitch-deck-generator",
+          "summary": "12 月 3 日上线的网页工具，输入公司网址或上传 PDF/PPTX/财务模型，自动抽取 ARR、用户数、市场规模等真实数据，按 YC/红杉的叙事顺序生成 12 页投资人 deck；提供 Airbnb、Uber、Dropbox、Coinbase 等 20 套已融资公司的结构模板，可在聊天界面改标题、换数据和视觉风格。生成与编辑免费，单次导出 16:9 PPTX/PDF 收 49 美元，Founder Pass 249 美元/年。要注意：导出的每页是整张高清图片，版式不会散，但文字不能在 PowerPoint 里逐字改。",
+          "tags": [
+            "融资路演",
+            "PPTX导出",
+            "真实数据",
+            "新工具"
+          ],
+          "reason": "「从材料抽真实数字、不编造指标」这个思路值得抄；但整页图片的导出方式，正好把「好看」和「可编辑」的取舍摆到台面上。",
+          "action": "拿它学结构就行——对照它给的 12 页顺序检查自己的汇报有没有缺「为什么是现在」；真要交稿还是在 PowerPoint 里重排，别被整页图片锁死。"
+        },
+        {
+          "time": "09:04",
+          "source": "EIN Presswire / Linkbricks Horizon-AI（2026-12-03，首尔）",
+          "heat": 82,
+          "category": "行业新闻",
+          "title": "韩国 VORA AI DOCS 全球上线：用自家文件喂 AI，出的是能接着改的 PPTX",
+          "url": "https://www.einpresswire.com/article/960157252/vora-ai-docs-launches-an-ai-presentation-maker-that-builds-decks-from-users-files",
+          "summary": "12 月 3 日，首尔公司 Linkbricks Horizon-AI 宣布英文版 VORA AI DOCS 全球可用。套件含 VORA WORD/SLIDE/CELL/HWP，可编辑 DOCX、PPTX、XLSX 等格式，网页版免安装，桌面版支持 macOS/Windows/Linux 离线编辑与本地保存。AI 能力基于自有知识库的 HYPER RAG（向量检索＋关键词＋本体＋知识图谱），从用户上传的材料里找证据、写成可编辑文件并在完整编辑器里打开；个人目前可免费试用。创始团队来自韩软 Hancom、Cyworld、Naver。",
+          "tags": [
+            "VORA",
+            "AI办公套件",
+            "可编辑PPTX",
+            "RAG"
+          ],
+          "reason": "「从自己的材料里找证据再出稿」比凭空生成更贴近真实办公；韩国老牌办公团队入局，也说明这类工具正从创业公司扩展到有文件格式积累的厂商。",
+          "action": "留意它的思路：把部门资料整理成可检索的知识库再让 AI 出稿。现阶段不必换工具，但可以先把常用材料归拢好，这套准备在任何工具里都用得上。"
+        },
+        {
+          "time": "09:06",
+          "source": "ENHE AI（2026-12-03，Canva 官方公告解读）",
+          "heat": 83,
+          "category": "软件更新",
+          "title": "Canva Craft 支持参考图：一张产品照＋一张手绘草图，出可编辑海报",
+          "url": "https://www.enhe-tech.com.cn/en/ai-news/canva-craft-image-references-product-poster-magic-layers",
+          "summary": "12 月 3 日 Canva 为 Dream Lab 里的 Craft 以及公开 API 增加图像参考，单次提示最多可带 12 张参考图。玩法是给每张图分工：产品照管外观（瓶身、标签、颜色），手绘草图管版面位置（标题和价格框放在哪）；生成后可用 Magic Layers 把设计拆成可编辑元素，单独改文案、移动主体。文章提醒：说明里没说会自动校对包装上的小字，标签要逐字比照实物；若标签被画歪，保留原始产品照做主体层、只让 AI 生成背景。",
+          "tags": [
+            "Canva",
+            "Craft",
+            "参考图",
+            "Magic Layers"
+          ],
+          "reason": "给 AI 两张分工明确的参考图，比写一大段「风格描述」靠谱得多——这套做法做 PPT 封面和产品页同样适用。",
+          "action": "下次做带产品图的页面，试试「实物照＋手绘草图」两张参考图分别指定用途；交付前把包装小字逐字核对，并确认标题和价格能单独改。"
+        },
+        {
+          "time": "09:08",
+          "source": "Microsoft Copilot 技巧汇总页（2026-12-03 更新，收录 12-01 官方条目）",
+          "heat": 80,
+          "category": "软件更新",
+          "title": "PowerPoint Copilot 两项新动作：品牌套件可复制共享编辑，幻灯片可据邮件会议生成",
+          "url": "https://pharma.intelligence-synthesis.com/zh-hant/copilot",
+          "summary": "该页按日期记录 Copilot 各应用更新，12 月 1 日两条与 PowerPoint 直接相关：一是「在 PowerPoint 的 Copilot 中复制、共用及编辑品牌套件」标记为新增；二是修订了「利用电子邮件、会议、Teams 聊天与人员信息制作幻灯片」的说明。同日还新增 Teams 双语逐步口译、SharePoint 库/清单的 Copilot 即时自定义检视等条目。12 月 2—3 日另有管理员部署自定义 MCP 连接器、模型选择等更新。",
+          "tags": [
+            "PowerPoint",
+            "Copilot",
+            "品牌套件",
+            "会议转幻灯片"
+          ],
+          "reason": "品牌套件能复制共享，意味着统一部门模板这件事终于不用每次从头教 AI；从邮件和会议记录直接出幻灯片，也贴着日常流程。",
+          "action": "做月会纪要转 PPT 时，先确认品牌套件已复制到团队空间；让 Copilot 从会议记录出稿后，逐条核对数字和责任人再发出去。"
+        },
+        {
+          "time": "09:10",
+          "source": "DEV Community（2026-12，Canva AI 设计路线分析）",
+          "heat": 78,
+          "category": "设计趋势",
+          "title": "Canva 的 AI 路线：Craft 管出图、Brush 管改图，可编辑性成了核心指标",
+          "url": "https://dev.to/arthur1988/canva-de-ai-she-ji-lu-xian-craft-brush-yu-ping-gu-bi-huan-5857",
+          "summary": "文章梳理 Canva 两个模型的分工：Craft 从零训练，先规划版式再做扩散生成，负责图像；Brush 基于开放权重模型开发，负责编辑设计里的文字、布局和其他元素。Canva 方面估计 AI 图像生成通常只能实现用户意图的约 70%—80%（属其判断，非独立测试），所以「改得动」不是附加功能而是完成任务的必要条件。文章由此把竞争焦点概括为三步闭环：生成前布局规划、生成后的设计编辑、贯穿训练的评估反馈。",
+          "tags": [
+            "可编辑性",
+            "Craft",
+            "Brush",
+            "设计工作流"
+          ],
+          "reason": "判断一个 AI 设计工具好坏的标准正在变：不看第一张图多惊艳，看后面十次修改顺不顺、品牌规范能不能落下去。",
+          "action": "选工具时加一条实测：让 AI 出稿后改一个标题、换一次数据、挪一张图，看版式会不会崩——比看样张有用得多。"
+        },
+        {
+          "time": "09:12",
+          "source": "WittyWires / PR Daily 转述微软 Ignite 公告（2026-12）",
+          "heat": 76,
+          "category": "教程观点",
+          "title": "Copilot 把员工反馈直接做成 PPT：好看之前，先查它有没有抹平分歧",
+          "url": "https://wittywires.com/forums/topic/microsofts-new-copilot-tools-target-comms-teams-reporting-backlog",
+          "summary": "微软面向企业传播团队推出三项 Copilot 能力：把 Viva Engage 领导公告下的讨论按主题归拢并生成带代表性原话的 PowerPoint（预计 12 月中旬前推送，需 M365 Copilot 许可）；用自然语言生成可交互仪表盘（Frontier 计划，12 月 GA）；以及 17 项 Viva Engage 现成技能，用于找出仍待回复的帖子。文章强调交付前要核对仪表盘计算、复核摘要，并提醒漂亮的数字和版式可能掩盖错误或把杂乱意见包装成虚假共识。",
+          "tags": [
+            "员工反馈",
+            "Copilot",
+            "事实核查",
+            "汇报观点"
+          ],
+          "reason": "AI 把杂乱意见收成漂亮 PPT 最危险的地方，是把不同意见「抹平」成一个看起来全员同意的结论。",
+          "action": "用 AI 汇总反馈做汇报时，保留几条原话和反对意见；数字与结论一律回原始记录核对，别只看幻灯片好不好看。"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "items": [
