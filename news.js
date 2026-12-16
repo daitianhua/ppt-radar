@@ -2,10 +2,134 @@ window.PPT_RADAR = {
   "site": {
     "name": "PPT 每日雷达",
     "slogan": "每天帮企业人盯紧 PPT 工具、软件与设计动态，附一条能落地的建议",
-    "updated": "2026-12-15",
-    "updatedAt": "2026-12-15 09:13"
+    "updated": "2026-12-16",
+    "updatedAt": "2026-12-16 09:18"
   },
   "days": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "time": "08:02",
+          "source": "Business Wire / Yahoo Finance / Morningstar（2026-12-15 官方发布）",
+          "heat": 92,
+          "category": "工具动态",
+          "title": "Gamma 发布 Brand Systems + Skills：一句话导入公司品牌几分钟变模板，重复活存成可复用技能，全计划可用",
+          "url": "https://www.morningstar.com/news/business-wire/20261215333472/gamma-launches-new-suite-of-tools-to-keep-every-teams-visual-content-on-brand",
+          "summary": "Gamma 12 月 15 日发布 Brand Systems 和 Skills 两件套。Brand Systems 把公司的颜色、logo、图片、语气、术语集中到一处，可从网站、品牌规范或已有 deck 一步导入，再生成 5 个不同视觉方向的 lookbook 供挑选，并据此搭出销售 deck、客户故事、社交轮播、单页等模板，每套模板自带品牌护栏指令，销售或客户成功直接拿来用也走在品牌内。Skills 则把团队反复做的事存成一条指令，同事换输入即可复用，不用每次重新教 Gamma。11 月底小范围推送以来已有超 3000 次品牌导入，平均 2 分钟从导入到出品牌板，63% 的团队零修改直接通过。Free 到 Team 全部计划开放，顾问委员会含纽约时报、亚马逊 Prime Studios、万事达、IBM。",
+          "tags": [
+            "Gamma",
+            "品牌一致性",
+            "Skills",
+            "企业市场"
+          ],
+          "reason": "这是 Gamma 从「个人快速出稿」正式转向企业市场的一步。它要解的痛点很真实：通用 AI 让每个人都能做 deck，品牌反而散得最快——要么接受跑偏的稿子出门，要么把活退回设计团队，而后者正是 AI 本想消灭的瓶颈。对做单证、汇报的岗位来说，品牌护栏内置到模板，比事后逐页改字体靠谱得多。",
+          "action": "如果单位有品牌规范或固定汇报模板，先用免费档试一次：把官网或一份旧 deck 导进去，看生成的 5 套 lookbook 哪套最接近要求，再把「每页标题结论化」「数据页只出要点」这类团队习惯存成 Skills 复用。注意 63% 零修改通过是厂商口径，正式对外前仍要拿最严的品牌手册逐项核对。"
+        },
+        {
+          "time": "08:10",
+          "source": "Microsoft Tech Community（Copilot 官方博客，2026-12）",
+          "heat": 84,
+          "category": "软件更新",
+          "title": "微软插件注册表在 PowerPoint 12 月完成 GA：Word/Excel/Copilot/Cowork 的插件统一到一处，IT 一次审批到处可用",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/your-plugins-available-across-all-apps/4582076",
+          "summary": "微软官方博客确认，插件注册表已在 Word、Excel、Teams、Cowork、SharePoint 和 Copilot 全面 GA，PowerPoint 的 GA 推送 12 月内完成。插件 = 可复用技能（让 Copilot 按固定方式做同一件事）+ 工具（连接器，在设定权限内找信息或执行动作）。同一批插件无论从 Word、Excel、PowerPoint 还是 Copilot app、Cowork 发起都能调用，IT 只需在一个地方审批和管理微软、合作伙伴和自建插件，开发者发布一次即可覆盖所有入口。官方举例：销售在 PowerPoint 里调用销售插件，把账户洞察、机会、承诺直接拉进给客户的业务复盘，基于财务数字生成而非从零重做。首批合作插件含 FactSet、Salesforce、HubSpot、Harvey、Thomson Reuters 等。",
+          "tags": [
+            "Microsoft Copilot",
+            "插件注册表",
+            "PowerPoint",
+            "企业治理"
+          ],
+          "reason": "插件跨应用打通，意味着「做 deck 的能力」开始像 App 一样被集中分发和治理。对国企这类IT管控严格的单位尤其关键：一次审批、权限清晰，比员工各自装插件安全得多。官方演示的「财务数字直接进客户复盘」正是多数汇报岗的真实场景。",
+          "action": "先问单位 IT 两件事：插件注册表是否已在租户开放、哪些插件已获批。做客户或经营复盘 PPT 时，优先用已获批的销售/财务插件拉真实数据，别让 Copilot 凭空写数字；涉及未公开数据的连接器，审批前不要接。"
+        },
+        {
+          "time": "08:20",
+          "source": "联想应用商店 / 天极下载 / PC下载网（2026-12-14~15 版本更新）",
+          "heat": 76,
+          "category": "软件更新",
+          "title": "WPS Office 桌面版 12 月中旬迭代至 v12.1.0.30321：灵犀「边聊边改」与 AI 生成 PPT 随正式版固化",
+          "url": "https://lestore.lenovo.com/detail/13407?keyword=WPS%20Office&origin=360search",
+          "summary": "联想应用商店显示 WPS Office 于 12 月 15 日更新至 v12.1.0.30321，天极、PC下载网等渠道也在 12 月 14 日同步更新桌面 v12.1.0.29161 与安卓 26.12.0。版本号背后是前阵子内测的灵犀能力进入稳定通道：与 WPS 灵犀对话即可完成搜索、阅读、文档创作、演示文稿生成、图像生成和数据分析，无需跳出软件；演示侧主打「输入主题→生成逻辑提纲→匹配模板出完整 PPT」的边聊边改，文字、表格、PDF 的 AI 能力一并固化。更新日志以性能优化为主。",
+          "tags": [
+            "WPS Office",
+            "灵犀",
+            "边聊边改",
+            "版本更新"
+          ],
+          "reason": "此前 WPS 的 AI 演示能力多以内测、发布会形式出现，这次是稳定版本号落地——意味着普通用户默认就能用到，不再需要申请内测。对日常在 WPS 里做单证、汇报的人，AI 从「尝鲜功能」变成「随身工具」的分界线就在这里。",
+          "action": "把手头的汇报主题先让灵犀出提纲，再逐页「圈哪改哪」，比一次性生成整份更可控。涉及公司数据的稿子别直接喂公有云 AI；导出后重点查图表是否随数据可编辑，避免交付时变成静态图。"
+        },
+        {
+          "time": "08:32",
+          "source": "The Inference / EMARKETER / Startup Daily（2026-12-15 估值追踪）",
+          "heat": 85,
+          "category": "行业新闻",
+          "title": "Canva 估值三个月从 420 亿缩到 275 亿美元，联手 Superside 做企业品牌套件，主打「反 AI 塑料感」",
+          "url": "https://theinference.org/article/canva-taps-superside-to-keep-ai-content-on-brand-as-its-valuation-slides-from-42-billion-to-27-5-billion",
+          "summary": "截至 12 月 15 日的一份券商调查把 Canva 估值压到 275 亿美元，较此前 420 亿缩水约 21%，低于澳洲本地 VC 的定价。联合创始人 Cliff Obrecht 称 Cora 助手主要跑 Canva 自研模型，把 AI 交付成本砍了至少 90%，并把 Canva 定位成「anti-slop machine（反烂稿机器）」——用户从真人做的视觉起步，创作者从 2 亿美元基金拿版税。Canva 同时牵手 AI 创意机构 Superside 做企业品牌套件。但质疑声也在：动态设计工作室 leftchannel 负责人认为，产能过剩的团队缺的不是人手而是「品牌该说什么」的清晰度，铺更多模板只会把现有的好坏一起放大。83.5% 营销人认同创意影响广告效果，仅 58.5% 说团队对「好创意」有统一定义。",
+          "tags": [
+            "Canva",
+            "估值",
+            "品牌套件",
+            "AI 成本"
+          ],
+          "reason": "Canva 估值回撤和 Gamma 做 Brand Systems 撞在同一周，指向同一个行业转身：AI 出图已经不值钱了，「怎么让 AI 出的东西不跑偏品牌」才值钱。这对选型的人是个提醒——别只看生成快不快，要看它能不能守住统一视觉。",
+          "action": "用 Canva 或类似工具出对外物料时，先确认字体和素材能否带出平台（官方明说 PPTX 导出主要为兼容，字体可能丢失、素材有授权边界）。建立一套统一的品牌色/字体对照表，AI 出稿后按表核一遍，别让「产能上去了、辨识度下来了」。"
+        },
+        {
+          "time": "08:44",
+          "source": "Dribbble Stories（2026-12-15 设计趋势年度盘点）",
+          "heat": 80,
+          "category": "设计趋势",
+          "title": "Dribbble 2027 设计趋势：生成式 UI 上榜，Google 发 A2UI 开放标准让 AI 只用公司自有设计系统搭界面",
+          "url": "https://dribbble.com/stories/2026/12/15/top-design-trends-2027",
+          "summary": "Dribbble 12 月 15 日汇集多家设计机构的 2027 判断，三条主线交织：一是生成式 UI——AI 按每个人当下要做的事现搭界面和控件，Google 已把它放进 Gemini app 和 Search，并发布 A2UI 1.0 开放标准，让 AI 只用公司自己的设计系统构建屏幕；二是「AI 让人做得越来越像」反而把强烈品牌个性和手工质感推回中心，UPQODE 主张大胆有表现力的字体，一句有力标题几秒传达品牌声音；三是网站和产品要同时服务人和 AI 系统。实践要点来自一线：走生成式路线先建系统再画屏——定好组件、版式规则、品牌外观，明确 AI 能改什么，字体、颜色、动效、语气始终在品牌内，并让人随时能改 AI 的选择。",
+          "tags": [
+            "2027 趋势",
+            "生成式 UI",
+            "A2UI",
+            "品牌个性"
+          ],
+          "reason": "「先定系统、再让 AI 在里面发挥」正在从网页设计蔓延到演示文稿，和前面 Gamma、Canva 的品牌套件是同一个逻辑。对做 PPT 的人，这意味着与其每次调格式，不如先把母版、主题字体、配色层级建扎实——AI 才不会乱填。",
+          "action": "花半小时整理一份本单位的「设计底座」：主题色、1-2 套字体、标题/正文字号、常用版式。之后无论用 Copilot、Gamma 还是 WPS 生成，都先套这份底座再让 AI 微调。标题别写「市场分析」这种目录词，改成一句带结论的话。"
+        },
+        {
+          "time": "08:56",
+          "source": "Smart Investment Today（2026-12-14 融资路演工具横评）",
+          "heat": 82,
+          "category": "教程观点",
+          "title": "种子轮路演三款工具横评：Gamma 出链接最快、Beautiful.ai 手工页最整洁、Presentations.AI 最懂投资人顺序",
+          "url": "https://smartinvestmenttoday.com/2026/12/14/gamma-vs-beautiful-ai-vs-presentations-ai-for-founders-raising-a-seed-round",
+          "summary": "面向正在融资的创始人，文章把 Gamma、Beautiful.ai、Presentations.AI 放在真实的种子轮场景里比：投资人一天看几十份 deck，只在固定位置找几个答案——问题、方案、为何是现在、市场、产品、早期数据、商业模式、竞争、团队、要多少钱。结论是 Gamma 最快出好看的网页链接、卡片式现代感强，但导出 PowerPoint 常需清理版式，且品牌多为手工主题、按席位计费；Beautiful.ai 的 Smart Slides 自动对齐让手工页始终整洁，但没有永久免费版，只有 14 天试用，Team 版约 40 美元/人/月；Presentations.AI 用 AI Pitch Deck Generator 按投资人预期顺序出稿，付费计划均可导出可编辑 PPTX，还配 Studio 人工帮忙。三家价格口径来自 2026 年底第三方追踪，购买前需复核。",
+          "tags": [
+            "路演 deck",
+            "工具横评",
+            "可编辑 PPTX",
+            "选型"
+          ],
+          "reason": "「投资人按固定顺序找答案」这条其实适用于所有汇报——领导也是在你的 deck 里扫特定位置。选工具的关键不是谁出图漂亮，而是导出后能不能逐字改、能不能按需生成多个版本。这和最近赛道从「卷生成速度」转向「卷可编辑性」完全一致。",
+          "action": "做汇报前先把叙事顺序钉死：结论前置、数据能对回原始表、结尾明确要什么。选型时先问一句「导出 PPTX 后文字和图表能不能单独改」，再比价格。用网页链接分享方便，但对方要转发文件时，一份干净的可编辑 PPTX 更稳。"
+        },
+        {
+          "time": "09:08",
+          "source": "Ideaseed / Microsoft 365 消息中心 MC1470885（12 月底完成推送）",
+          "heat": 78,
+          "category": "教程观点",
+          "title": "Copilot 按钮变成「选中即给提示」，12 月底全量完成：品牌没做进模板，AI 每次小改都在悄悄跑偏",
+          "url": "https://www.ideaseed.com.au/insights/copilot-button-prompts-selection-template-ready",
+          "summary": "Word、Excel、PowerPoint 里的 Copilot 按钮现在自带输入框，选中表格、图表或一段文字，它会给出与这块内容相关的提示，9 月开始推送、12 月底在 Windows/Mac/Web 完成，且无需管理员操作——很多人某天上班就发现按钮已在手边。问题在于「小改」比「大稿」更容易漏审：大稿会走正式评审，随手点的「把这个表格整理下」「把这段改顺」常常被点完就过。Ideaseed 提醒，Copilot 只能用到文件里真实存在的结构：标题要用真正的标题样式而非放大加粗，表格要有品牌表格样式，图表颜色取自主题强调色，幻灯片内容要放在版式占位符里而非散落的文本框——否则 AI 会用内置默认值填坑，品牌就随每次小改一点点漂移。",
+          "tags": [
+            "Copilot",
+            "品牌漂移",
+            "模板规范",
+            "小改审查"
+          ],
+          "reason": "这是对「AI 改稿」最容易忽视的风险提示：真正侵蚀品牌一致性的往往不是一次性生成的大稿，而是每天几十次无人复核的小修改。而且这次是默认开启、无需 IT 批准，覆盖面会很大。",
+          "action": "赶在推送完成前做一次模板体检：把品牌色和字体设到主题层、给常用表格存一两套品牌样式、把「自定义版式 4」这类名字改成看得懂的名字、把示例文字用样式重建。之后要求团队：AI 小改后至少扫一眼颜色和字号，对外稿保留人工复核。"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "items": [
