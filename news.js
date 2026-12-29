@@ -2,10 +2,128 @@ window.PPT_RADAR = {
   "site": {
     "name": "PPT 每日雷达",
     "slogan": "每天帮企业人盯紧 PPT 工具、软件与设计动态，附一条能落地的建议",
-    "updated": "2026-12-28",
-    "updatedAt": "2026-12-28 09:12"
+    "updated": "2026-12-29",
+    "updatedAt": "2026-12-29 09:16"
   },
   "days": [
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "time": "09:00",
+          "source": "AI 日报 AIPICK（2026-12-29）",
+          "heat": 84,
+          "category": "工具动态",
+          "title": "腾讯 WorkBuddy 限时免费开放：AI 直接操作电脑做 PPT、整理表格，新用户送 2000 积分",
+          "url": "https://aipick.news/daily",
+          "summary": "12 月 29 日 AI 日报收录：腾讯 WorkBuddy 官网限时免费开放，新用户赠送 2000 积分，可让 AI 直接操作电脑完成做 PPT、整理表格、填表单等任务。视频称背后是 12 月 24 日发布的混元 hi 4.1 flash，官方自测电脑操作任务成功率 74.9%，付费标准版每月 70 元起。官方同时提示跨应用协作尚不稳定，建议先用不重要的文件实测。",
+          "tags": [
+            "WorkBuddy",
+            "电脑操作",
+            "限时免费",
+            "混元"
+          ],
+          "reason": "从「对话里生成一份 PPT」到「AI 直接动你电脑上的文件和表格」，把做汇报的执行链路整个接管；但跨应用稳定性还没过关，值得先拿非关键文件摸底。",
+          "action": "领免费积分后先丢一份不重要的旧月报，让它试「整理表格 → 出 PPT」全流程，核对数据源与版式再决定是否用于正式汇报。"
+        },
+        {
+          "time": "09:00",
+          "source": "github.day 项目收录（数据截至 2026-12-28）",
+          "heat": 78,
+          "category": "工具动态",
+          "title": "开源 codex-slides 在 Codex 内做 AI 幻灯片：4-5 分钟出十几页，但 PPTX 是整页图片",
+          "url": "https://github.day/zh/resources/codex-slides",
+          "summary": "截至 12 月 28 日，nexu-io/codex-slides 约 1025 Star、MIT 许可，可在 Codex 内以插件或 marketplace 安装，沿用 codex login 无需另配 API Key。它把「研究 → 大纲 → 样式 → 渲染 → 编辑 → 展示 → 导出 PDF/PPTX」整条链做成可见可干预，Fast 模式并行渲染，约 4-5 分钟生成 10 多页；支持 Deck Agent 对话改稿、每次改动留不可变版本快照、标记批注后重生成、双窗口演讲模式。关键短板：导出的 PPTX 每页是整页图片，不是可逐个编辑的 PowerPoint 形状。",
+          "tags": [
+            "开源工具",
+            "Codex",
+            "PPTX 导出"
+          ],
+          "reason": "把「视觉好看」和「可编辑」的矛盾摆得很清楚：概念稿能快速迭代，可一旦要交给同事改字改数就卡住，选型得先看最终交付形态。",
+          "action": "只在不需二次编辑的提案封面或概念页用它；凡要回 PowerPoint 改的正式稿，仍走能出原生可编辑对象的工具。"
+        },
+        {
+          "time": "09:00",
+          "source": "WPS 官网社区（功能上新，讨论延续至 12 月末）",
+          "heat": 76,
+          "category": "软件更新",
+          "title": "WPS 演示「切换动画」一次新增 16 种效果，Windows 与鸿蒙版已上线",
+          "url": "https://home.wps.cn/topic/103803",
+          "summary": "WPS 演示在【切换】选项卡一次新增 16 个转场：闪耀、蜂巢、闪光、碎片、翻转、库、切换、窗口、轨道、缩放、显示、平移、摩天轮、传送带、旋转、飞过，覆盖光影粒子、3D 空间与镜头运镜三类风格，可设置效果选项、持续时间和换片方式并逐页预览。体验版本门槛：Windows 32 位 12.1.0.29690+、64 位 12.1.0.29670+，另有鸿蒙版，前往官网下载最新版即可。",
+          "tags": [
+            "WPS 演示",
+            "切换动画",
+            "版本更新"
+          ],
+          "reason": "年终汇报和发布会的常用转场补齐了，但转场是加分项不是救命项——正式经营汇报里用多了反而显得花哨。",
+          "action": "整份 deck 最多选 1 种克制的转场（如「平移」或「蜂巢」）统一全篇，别逐页换花样；先升级到门槛版本再试。"
+        },
+        {
+          "time": "09:00",
+          "source": "aiposthub（Google Workspace 2026 年 12 月更新解读）",
+          "heat": 80,
+          "category": "软件更新",
+          "title": "Google Slides 上线「全简报单提示词编辑」，一句话串接 Drive 文件重整整份 deck",
+          "url": "https://www.aiposthub.com/google-slides-gemini-full-deck-prompt-editing-guide-20261206",
+          "summary": "Google Workspace 12 月为 Slides 推送 Full-deck prompting：在同一个提示词框里直接引用 Drive 云端文件或上传本地参考件，用一句话同步调整整份简报的版面、语气、讲者备注与品牌视觉，而非逐页生成或只改单页文字。针对过去「跨页失忆」「脱离公司真实资料」「只会新建不会整修旧稿」三个断点，套用前会给出结构预览或变更摘要。主要面向含 Gemini 的 Workspace 付费商业版与企业版，免费个人号通常拿不到完整多档串接能力。",
+          "tags": [
+            "Google Slides",
+            "Gemini",
+            "整份改稿"
+          ],
+          "reason": "职场里九成活是改旧稿不是从零做；把「引用真实文件 + 全篇统一补讲稿」放进一个指令，正好打中跨页不一致和 AI 编数据的老毛病。",
+          "action": "改旧稿时先把公司企划书或 Sheets 报表放进 Drive，指令里写明页数、每页要点上限与「保留原数据图表」，先看变更摘要再套用。"
+        },
+        {
+          "time": "09:00",
+          "source": "金融界（2026-12-28 14:49）",
+          "heat": 88,
+          "category": "行业新闻",
+          "title": "「被模型更新碾死的 30 个应用」复盘：DeckCraft 等开源平替与自建软件侵蚀 Office 与 Canva",
+          "url": "https://stock.jrj.com.cn/2026/12/28144959680303.shtml",
+          "summary": "12 月 28 日金融界长文盘点模型更新对 SaaS 的冲击：10 月开发者 Brandon Thomas 借 Claude Opus 5.5 开源了 WordCraft、GridCraft、DeckCraft 三款办公平替，其中 DeckCraft 可读写 PPTX 并全屏放映；11 月 17 日 GPT-6.2 Astra 展示直接输出含表格、配图与标价的一页女装市场分析，直指 Canva 的模板报告场景。IncQuery 与 Third Bridge 12 月对 300 名企业决策者的调查显示，21% 企业已用 AI 自建软件替代部分外购功能，112 个替换案例中 63% 降低了同类软件总支出。文中「碾死」为形象表达，不代表相关产品停运。",
+          "tags": [
+            "行业冲击",
+            "开源平替",
+            "自建软件"
+          ],
+          "reason": "不是又一篇 AI 吹捧稿，而是把「套模板做一页分析」这类可被模型一口吞掉的工作明码标价出来，对靠 PPT 交付的中间环节是实打实的提醒。",
+          "action": "别把价值押在排版和套模板上；把力气挪到「口径谁定、数据从哪来、结论能不能担责」这三件模型替不了的事。"
+        },
+        {
+          "time": "09:00",
+          "source": "Themelocker（设计语言评论）",
+          "heat": 82,
+          "category": "设计趋势",
+          "title": "审美从「用户负担」变「模型默认值」：GPT-6.3-Astra 把留白与三级字级内建进预设",
+          "url": "https://themelocker.xyz/blog/gpt-6-3-astra-visual-aesthetic-design-language/",
+          "summary": "评论以 GPT-6.3-Astra 一句提示词生成的深色简报模板切入：字级层级收敛到三级以内、只用一个主色加灰阶辅色、页面边缘留出真正的呼吸空间，没有多余角标与装饰图标。文章认为 OpenAI 收购以产品品味著称的 NextSlide 团队终于在版本里兑现，把过去靠用户写「极简、克制、留白」提示词才能换来的效果变成模型默认；并对比 Anthropic 需提示约束、Google Neon 偏塞满画面，指出工具竞争点正从「能做什么」转向「预设做对什么」。",
+          "tags": [
+            "设计趋势",
+            "留白",
+            "模型审美"
+          ],
+          "reason": "解释了为什么今年 AI 出的稿子突然「没那么难看」了：不是你提示词写得好，是审美被封装进了默认值，也意味着「好看」本身不再是差异化。",
+          "action": "别再花时间调「极简风」提示词；把省下的精力放在删掉多余页、确认每页只留一个结论上。"
+        },
+        {
+          "time": "09:00",
+          "source": "HomeBusinessMag（客户提案 PowerPoint 工具横评）",
+          "heat": 84,
+          "category": "教程观点",
+          "title": "客户提案别从空白生成：PPT-Eval 显示前沿 Agent 仅完成 45% 任务，12 款工具比「改旧稿」能力",
+          "url": "https://homebusinessmag.com/best-ai-tools-powerpoint-client-proposal-decks",
+          "summary": "横评以「从你上一份 deck 起步」为前提，列出 Plus AI、Microsoft Copilot、ChatGPT for PowerPoint、Claude for PowerPoint、SlideSpeak、SlidesAI、thinkcell Assist、Templafy 等 12 款保留原品牌与可编辑图表的路径，并引 PPT-Eval 基准称前沿 Agent 仅完成 45% 的 PowerPoint 任务，人审仍是必需。给出的验收法很实在：拿一页带演讲者备注和链接 Excel 数据的复杂页实测，若字体漂移或图表被压平，说明工具其实在后台导出再导入，并非真原地编辑。",
+          "tags": [
+            "客户提案",
+            "原地编辑",
+            "PPT-Eval"
+          ],
+          "reason": "「导入旧稿保品牌」正在取代「一句话生成新稿」成选型主线；那条复杂页实测法比看十篇排行榜都能更快分辨真假原生。",
+          "action": "下次选工具先拿一份带备注、带链接图表的旧提案试改一页，看母版、字体、图表是否都可继续编辑，再谈月费。"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "items": [
