@@ -2,10 +2,127 @@ window.PPT_RADAR = {
   "site": {
     "name": "PPT 每日雷达",
     "slogan": "每天帮企业人盯紧 PPT 工具、软件与设计动态，附一条能落地的建议",
-    "updated": "2026-12-29",
-    "updatedAt": "2026-12-29 09:16"
+    "updated": "2026-12-30",
+    "updatedAt": "2026-12-30 09:25"
   },
   "days": [
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "time": "09:20",
+          "source": "Wonderslide（12 月 15–23 日八工具同题实测）",
+          "heat": 88,
+          "category": "工具动态",
+          "title": "同一份报告做成 12 页管理简报：八款 AI 工具实测，最快 40 秒但数字保真度差距很大",
+          "url": "https://wonderslide.com/blog/report-to-presentation-ai",
+          "summary": "Wonderslide 用同一份交通运输报告和同一提示词测试八款工具：ChatGPT Plus 40 秒最快，Copilot in PowerPoint 3 分 42 秒；原稿 20 个控制数字中，Copilot 两场景均 20/20，Gemini 19/20 与 20/20，Gamma 19/20，ChatGPT 15/20 与 16/20，Canva 13/20。原生元素方面，Copilot 有 9 张原生图表，Canva/Gamma 图表多为图片。所有能出可读稿的工具都至少改、删或编造部分内容。注意评测作者销售 Wonderslide，结果宜作参考而非绝对排名。",
+          "tags": [
+            "AI PPT 横评",
+            "数字保真",
+            "可编辑图表"
+          ],
+          "reason": "速度已经不是唯一差距，数字是否忠实、图表能不能继续改，才是正式汇报的硬门槛。",
+          "action": "选型时拿自己一份含 20 个关键数字的报告做同题测试，分别记录生成时间、数字错误数和导出后可编辑对象，不只看演示效果。"
+        },
+        {
+          "time": "09:10",
+          "source": "Gamma 开发者更新日志（12 月 15–18 日）",
+          "heat": 82,
+          "category": "软件更新",
+          "title": "Gamma API 支持导入 PowerPoint/PDF 后改稿，并新增分享权限设置接口",
+          "url": "https://developers.gamma.app/changelog/generate-api-ga-create-from-template-and-much-more",
+          "summary": "Gamma 12 月 API 更新显示：POST /uploads 可上传文件，再通过 POST /agent/generations 的 files 参数交给智能体，导入 PowerPoint 或 PDF 后原样编辑、换风格或另做新 deck；若关键 sourceUrls 无法读取，生成会失败而不是悄悄产出。12 月 18 日新增 PATCH /gammas/{id}/sharing，可设置工作区成员权限和外链访问权限，MCP 工具 update_gamma_sharing 同步开放，且改权限不耗 credits。",
+          "tags": [
+            "Gamma API",
+            "PPT 导入",
+            "权限管理"
+          ],
+          "reason": "AI 演示开始接入企业系统：不只是人点按钮做稿，而是程序能批量导入旧稿、改稿并控制谁能看。",
+          "action": "内部批量更新月报前，先用一份脱敏 PPTX 跑通上传—生成—导出，并把外链权限测试纳入流程，默认不要开放有链接可看。"
+        },
+        {
+          "time": "09:00",
+          "source": "PetaPixel / Pivot News（12 月 15 日更新，12 月 28 日整理）",
+          "heat": 80,
+          "category": "工具动态",
+          "title": "Canva 重建 Dream Lab：15 个以上图像、视频、音频模型放进同一个比价工作台",
+          "url": "https://pivotnews.ai/five/canva-folds-more-than-15-ai-models-into-rebuilt-dream",
+          "summary": "Canva 将 Dream Lab 从图像生成器扩成图像、视频、音频一体的 AI 工作台，接入 OpenAI、字节跳动、ElevenLabs、Meta、MiniMax、快手及自家 Craft 等 15 个以上模型；同一提示可跨模型并排对比，静图最多可附 16 张参考图，结果直接进入 Canva 编辑器加字幕、品牌和尺寸。Free、Pro、Business 可用，但各套餐生成额度未公开，也尚无独立横向质量测试。",
+          "tags": [
+            "Canva",
+            "Dream Lab",
+            "多模型"
+          ],
+          "reason": "做演示配图和短视频素材不必在多个生成器之间来回搬，但额度不透明，先小规模试再批量用。",
+          "action": "给同一页封面写一条固定提示，分别用两个模型出图，按品牌色、文字准确性和可编辑性选一个；先确认余额消耗再批量生成。"
+        },
+        {
+          "time": "08:50",
+          "source": "Canva 官方定价页 / WhatTechNews（12 月套餐口径）",
+          "heat": 76,
+          "category": "行业新闻",
+          "title": "Canva Teams 对新用户停售，统一转向 Business：团队采购与额度口径发生变化",
+          "url": "http://www.wtechni.com/blog/canva-for-teams",
+          "summary": "据 Canva 最新定价口径，Teams 套餐对新买家停售，新客户统一进入 Canva Business，美国区报价约 25 美元/人/月或 250 美元/人/年；Pro 为 18 美元/月或 144 美元/年。Brand Kit 容量随档位提升，老 Teams 用户可保留原价直到切换或退订。该变化影响的是团队采购路径，不代表原有团队账号会立即失效。",
+          "tags": [
+            "Canva",
+            "套餐调整",
+            "团队采购"
+          ],
+          "reason": "AI 功能增加后，演示工具的团队版命名、价格和额度正在重排；续费前需要重新算人均成本。",
+          "action": "续费前核对现有 Teams 账号的升级报价、Brand Kit 数量和 AI 额度，拿实际活跃人数对比 Business，不为闲置席位买单。"
+        },
+        {
+          "time": "08:40",
+          "source": "站酷 / 吉祥设计（2027 趋势判断）",
+          "heat": 78,
+          "category": "设计趋势",
+          "title": "2027 演示提案趋势：从一次性翻页，走向会后还能点、还能算的网页化交付",
+          "url": "https://www.zcool.com.cn/article/ZMTg1MDA4OA==.html",
+          "summary": "文章判断静态幻灯片作为一次性表演正在退场，HTML/CSS/JavaScript 演示可嵌入实时数据、交互计算器、3D 模型和可点击仪表盘，让客户在会后继续调整条件、比较方案。AI负责生成基础层，人负责核心论点、数据关系和交互路径。轻量页面只需一两个可调参数和几组对比视图，不必做成复杂应用。",
+          "tags": [
+            "网页化提案",
+            "交互演示",
+            "数据叙事"
+          ],
+          "reason": "不是每份 PPT 都要改成网页，但需要会后反复推演的方案，静态文件确实留不住后续使用。",
+          "action": "选一份需要客户反复算价的提案，把核心比较表做成带两个可调参数的轻量页面；普通内部汇报仍保留 PPTX。"
+        },
+        {
+          "time": "08:30",
+          "source": "Inplain（12 月 28 日核对微软 MC1605705）",
+          "heat": 79,
+          "category": "教程观点",
+          "title": "PowerPoint 转视频该发 MP4 还是在线链接？按文件是否还会继续改来决定",
+          "url": "https://inplain.app/blog/powerpoint-copilot-export-to-video",
+          "summary": "教程区分两种交付：已经定稿的演讲适合导出带 Copilot 旁白的 MP4，方便无 PowerPoint 环境观看；仍会变化的 deck 更适合分享可编辑在线链接，避免每改一版就重导视频。文中核对了入口：文件存 OneDrive/SharePoint，桌面版 Record → Export to Video → Enhanced with Copilot，并提醒该功能依赖 Copilot 许可和组织账号 Clipchamp 权限，12 月 28 日路线图仍为开发中。",
+          "tags": [
+            "PowerPoint",
+            "视频导出",
+            "交付方式"
+          ],
+          "reason": "同一个演示有多种生命形态，视频适合观看，链接适合协作；发错格式会让后续修改成本翻倍。",
+          "action": "定稿培训材料再导 MP4，并先人工核对旁白与备注；还在征求意见的稿子只发链接，别提前做成视频。"
+        },
+        {
+          "time": "08:20",
+          "source": "Tygart Media（12 月 4 日实操指南）",
+          "heat": 75,
+          "category": "教程观点",
+          "title": "Copilot 做 PowerPoint 别只盯着页面：模板、讲者备注和数据口径要一起管",
+          "url": "https://tygartmedia.com/copilot-powerpoint-presentation-creation-speaker-notes-2026/",
+          "summary": "这篇实操指南把 Copilot 建 deck 的输入拆成 Word/PDF 源文件、企业 Slide Master 模板和讲者备注三层：先用源材料确定事实，用母版统一视觉，再让备注补充口头解释而非重复页面文字。对经常做客户提案和内部汇报的人，重点不是一次生成多少页，而是生成后能否沿品牌模板继续编辑。",
+          "tags": [
+            "Copilot",
+            "演讲者备注",
+            "企业模板"
+          ],
+          "reason": "AI 能把页面做满，却容易把备注写成第二份 PPT；备注写不好，视频旁白和现场讲稿都会一起失真。",
+          "action": "把公司母版和一份脱敏旧稿作为参考一起交给 Copilot，明确要求备注只写口头补充、案例和过渡句，并逐页对照源文件核数。"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "items": [
