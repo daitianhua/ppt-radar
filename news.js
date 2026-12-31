@@ -2,10 +2,127 @@ window.PPT_RADAR = {
   "site": {
     "name": "PPT 每日雷达",
     "slogan": "每天帮企业人盯紧 PPT 工具、软件与设计动态，附一条能落地的建议",
-    "updated": "2026-12-30",
-    "updatedAt": "2026-12-30 09:25"
+    "updated": "2026-12-31",
+    "updatedAt": "2026-12-31 09:17"
   },
   "days": [
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "time": "09:10",
+          "source": "天极下载网（12-30 版本库）",
+          "heat": 80,
+          "category": "软件更新",
+          "title": "WPS 2026 正式版 12.1.0.30321 发布：AI 生成 PPT、智能文档与多端续写打包更新",
+          "url": "https://www.mydown.com/soft/44/365544.shtml",
+          "summary": "12 月 30 日上架的 WPS 2026 正式版 12.1.0.30321（Win 全平台，299MB）把 AI 入口放在菜单栏末尾，新用户可领 15 天 WPS AI 体验，解锁 AI 生成 PPT、AI 数据助手、AI 阅读助手；同步提供智能文档/智能表格/智能表单、云同步与「WPS 随行」跨设备续写，企业账号可切 WPS 365 协作。",
+          "tags": [
+            "WPS 2026",
+            "AI 生成PPT",
+            "版本更新"
+          ],
+          "reason": "年底这版是国内职场最常用的办公套件更新，AI 生成 PPT 从插件变成菜单栏原生入口，对日常汇报影响最直接。",
+          "action": "升级前先确认单位是否统一发放版本；升级后试一次「AI 生成 PPT」并核对导出 PPTX 的字体与版式是否走样。"
+        },
+        {
+          "time": "09:05",
+          "source": "GitHub 镜像 / oh-my-ppt（v3.3.1，12-30）",
+          "heat": 84,
+          "category": "工具动态",
+          "title": "开源本地优先工具 Oh My PPT v3.3.1 发布：生成可拖拽 HTML 幻灯片，PPTX 双向导入导出",
+          "url": "https://git.hiwiki.org/zh-CN/repo/arcsin1/oh-my-ppt",
+          "summary": "12 月 30 日发布 v3.3.1，约 2.9k Stars、Apache-2.0。描述主题后由 AI 产出可拖拽编辑的 HTML 幻灯片，支持导入已有 PPTX 模板再编辑、导出真实可编辑 PPTX（自研 pptx2json/html2pptx），内置 90+ 风格 Skill、14 款字体与多模型配图；会话与素材全留本机，可接 OpenAI 兼容模型或本地 Ollama，另支持 PDF/PNG/MP4 导出。",
+          "tags": [
+            "开源",
+            "本地优先",
+            "可编辑PPTX"
+          ],
+          "reason": "「数据不出本机 + 真可编辑 PPTX + 能沿用旧模板」三件事凑齐，正好对上内网/涉密资料多的岗位需求。",
+          "action": "拿一份不涉密的旧汇报模板试一次 PPTX 导入再导出，重点看图表和文本框是否还能单独选中改字。"
+        },
+        {
+          "time": "09:00",
+          "source": "瓜皮科技 AI 工具库（12-31 检测）",
+          "heat": 78,
+          "category": "工具动态",
+          "title": "二狗PPT 走「中式职场 + 去 AI 味」路线：基于 DeepSeek-V4.1，专攻国企汇报与工作总结",
+          "url": "https://ai.guapikeji.com/tool/2dogppt",
+          "summary": "基于 DeepSeek-V4.1 与自研 AI Agent 调度系统，支持输入主题或上传 Word/PDF/Excel/PPT 生成结构化大纲并套中式职场模板，导出标准 PPTX 可在 PowerPoint/WPS 继续编辑；面向国企汇报、传统行业总结、乙方方案优化，按量付费（购买狗粮）不设包月包年，新用户赠 200 狗粮。",
+          "tags": [
+            "国产工具",
+            "国企汇报",
+            "去AI味"
+          ],
+          "reason": "少见直接点名国企汇报与传统行业总结场景的 AI PPT 工具，按量付费也适合一年只做几份大汇报的节奏。",
+          "action": "先领免费额度，用一份已写好的月度总结文档导入试稿，只比大纲逻辑和模板是否合单位口径，别急着付费。"
+        },
+        {
+          "time": "08:55",
+          "source": "Wonderslide 年度复盘（13 项实测汇总）",
+          "heat": 91,
+          "category": "行业新闻",
+          "title": "Wonderslide 2026 AI 演示年终复盘：聊天助手都会出 PPTX，但 8 工具 92 页文字留存从 41% 到 100%",
+          "url": "https://wonderslide.com/blog/ai-presentations-2026-year-in-review",
+          "summary": "汇总 2026 年 13 项实测提出六大转向：①ChatGPT/Claude/Gemini/Copilot 已能返回 PPTX，ChatGPT Go 与 Gemini Pro 保住全部 38 个数字并出原生图表，部分免费档把图表导成图片；②「改好我的旧 deck」成独立需求，8 工具 92 页 3932 词文字留存 41%-100%，Canva 在简报里替换了几乎全部数字；③图表仍是共同短板，Gamma 导出、PDF 转 PPT、PPT 转 Google Slides 都把图表变图片；④图像模型小字已够做信息图（GPT Image 2 中档 71/71 行正确）。Wonderslide 自身改为聊天式、免费档可下可编辑 PPTX，半年产出超 2.4 万份。",
+          "tags": [
+            "年度复盘",
+            "保真度",
+            "原生图表"
+          ],
+          "reason": "年底最扎实的一份「别只看好不好看，要看字、数字、图表有没有被偷偷改掉」证据汇总，直接决定明年怎么选工具。",
+          "action": "定一条硬验收：导出 PPTX 后逐张点开图表看能否改数据、逐项核对原文数字，再决定要不要用这款工具交正式稿。"
+        },
+        {
+          "time": "08:50",
+          "source": "界面新闻（12-30 16:22）",
+          "heat": 89,
+          "category": "设计趋势",
+          "title": "吴晓波「AI 闪耀中国」首用 HTML 交互网页驱动 86 米巨幕，演示从翻页文件转向机器可读信源",
+          "url": "https://www.jiemian.com/article/15505098.html",
+          "summary": "12 月 26 日厦门 3 小时大秀首次由传统 PPT 与开放 HTML 网页双载体完成，HTML 架构驱动 86 米超宽巨幕，接入游戏引擎、蓝牙/射频/雷达人屏联动；同一套内容在舞台撑满宽屏、手机端自动转竖屏，散场两天网页访问近百万次。MassNote 创始人称今年「最困难」，因 AI 已会做 PPT，于是放弃辅助排版直接换载体；文章判断 2027 年大型演示将从一次性视觉工程，转为兼顾现场体感与 GEO（生成式引擎优化）的长期信息资产。",
+          "tags": [
+            "HTML演示",
+            "交互大屏",
+            "2027趋势"
+          ],
+          "reason": "「AI 会做 PPT 后，价值往哪跑」这个问题有了具体答案：不再是排版，而是交互载体与会后能被搜索/大模型检索的结构化内容。",
+          "action": "重要对外汇报别只留一份 .pptx 睡在硬盘；同一套核心结论同步整理成结构化网页或文档，方便会后检索和复用。"
+        },
+        {
+          "time": "08:45",
+          "source": "TolsAI 每日榜（12-31 更新）",
+          "heat": 76,
+          "category": "行业新闻",
+          "title": "12 月 31 日 AI 演示工具榜：Playyy 登顶，开源与本地优先工具占据半壁",
+          "url": "https://www.tolsai.com/zh/rankings/category?category=ai-presentation-generator",
+          "summary": "TolsAI 按来源热度、站内互动与新鲜度重算的 12 月 31 日榜：#1 Playyy（35.9，同一画布生成可编辑图片/幻灯片/文档/网站的 AI 设计代理）、#2 Aulopolis（31.0，一句话出可编辑演示）、#3 Oh My PPT（31.0，本地优先开源、可编辑 HTML 幻灯片导 PPTX）、#4 Huashu Design（29.8，MIT 开源智能体设计技能，含可编辑 PPT）、#5 OpenNotebook（29.4，开源自部署，资料转带讲解幻灯片）。",
+          "tags": [
+            "工具榜",
+            "开源生态",
+            "设计代理"
+          ],
+          "reason": "年底榜单的构成变化很说明问题：同一画布多形态输出、本地优先、MIT/自部署正在挤进头部，不再是清一色云端一键生成。",
+          "action": "选型时把「可编辑导出 + 数据存放位置」放在综合分前面，榜单分数只当发现新工具的入口。"
+        },
+        {
+          "time": "08:40",
+          "source": "AtomGit AI 社区 / CSDN（.pptx 压缩包拆解实验）",
+          "heat": 85,
+          "category": "教程观点",
+          "title": "拆开 5 款 AI 工具导出的 .pptx：6 张幻灯片只塞 1 张位图，四种「偷懒」构造一眼现形",
+          "url": "https://tianqi.csdn.net/6b34f3b7fab7a3703e0be7f0.html",
+          "summary": "同一张 1536×1536 六宫格海报（埋入 35 条可核对文本）交给 Gamma 5、Manus 2.0 Lite、NotebookLM、Canva Cora、Genspark，要求出 6 页 9:16 原生可编辑幻灯片；Genspark 免费档拦下 .pptx 下载，作者用 python-pptx + zipfile 拆开其余四份 XML，文件体积从 94.2KB 到 10.18MB 差百倍。最典型的是 Canva Cora 的 ppt/media 里只有 1 张 4.5MB 原海报，6 页靠负偏移裁剪框各抠一块，预览几乎看不出，改字时才发现整页都是位图。",
+          "tags": [
+            "PPTX拆解",
+            "可编辑性",
+            "验收方法"
+          ],
+          "reason": "给「导出 PPTX 就算可编辑」这个常见误解提供了肉眼可抄的验证法：看媒体目录和文本框数量，比看渲染截图靠谱。",
+          "action": "交付前把 .pptx 后缀改成 .zip 解压，扫一眼 ppt/media 里是不是整页大图；再随手双击一处文字确认能直接改。"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "items": [
